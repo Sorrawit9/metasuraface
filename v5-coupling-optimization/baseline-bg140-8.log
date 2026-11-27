@@ -1,0 +1,87 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:47:23 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgVerification.class
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 27, 2026, 11:47:33 AM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 8 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 659/670 702/702
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 8 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   1 % - Compile Equations: Wavelength Domain
+Memory: 833/833 863/863
+           Current Progress:   1 % - Creating visualization mesh
+Memory: 994/1103 1028/1168
+Time: 5 s.
+Physical memory: 1.1 GB
+Virtual memory: 1.17 GB
+Ended at Nov 27, 2026, 11:47:39 AM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 27, 2026, 11:47:39 AM.
+           Current Progress:   1 % - Dependent Variables 1
+Memory: 1333/1394 1378/1446
+Solution time: 0 s.
+Physical memory: 1.39 GB
+Virtual memory: 1.45 GB
+Ended at Nov 27, 2026, 11:47:39 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 27, 2026, 11:47:39 AM.
+Parametric solver
+           Current Progress:   2 % - Stationary Solver 1
+Memory: 1444/1468 1495/1521
+Linear solver
+Number of degrees of freedom solved for: 2663564.
+  
+Parameter basis = 0.
+----       Current Progress:  45 % - Assembling residual
+Memory: 1503/1503 1580/1580
+----       Current Progress:  45 % - 
+Memory: 1587/1786 1658/1861
+----       Current Progress:  46 % - Assembling sparsity pattern
+Memory: 1944/1944 2039/2039
+----       Current Progress:  46 % - Assembling matrices
+Memory: 3447/3482 3633/3671
+----       Current Progress:  47 % - Assembling matrices
+Memory: 5036/5510 5292/5820
+----       Current Progress:  48 % - Assembling matrices
+Memory: 5022/5510 5271/5820
+----       Current Progress:  48 % - 
+Memory: 4942/5510 5210/5820
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 5.6e+06
+Explicit-Orthonormal null-space function used.
+----       Current Progress:  48 % - Matrix factorization
+Memory: 3918/5533 4126/5825
+---------- Current Progress: 100 % - Matrix factorization
+Memory: 4471/6564 4592/7828
+Solution time: 18 s.
+Physical memory: 6.56 GB
+Virtual memory: 7.83 GB
+Ended at Nov 27, 2026, 11:47:56 AM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+
+/******************/
+/*****Error********/
+/******************/
+Error running java class.
+The following feature has encountered a problem:
+ - Feature: Stationary Solver 1 (sol1/s1)
+Failed to find a solution for the initial parameter.
+Out of memory during LU factorization.
+Returned solution is not converged.
+Not all parameter steps returned.
+The following feature has encountered a problem:
+ - Class: MpgVerification
+Saving model: C:\Users\User\Downloads\mpg-design\MpgVerification_Verify.mph
+Save time: 0 s.
+Total time: 34 s.

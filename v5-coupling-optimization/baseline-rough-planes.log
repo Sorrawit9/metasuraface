@@ -1,0 +1,10 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:30:56 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgPlaneRead.class
+Class run time: 92 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgPlaneRead_PlaneRead.mph
+Save time: 2 s.
+Total time: 95 s.

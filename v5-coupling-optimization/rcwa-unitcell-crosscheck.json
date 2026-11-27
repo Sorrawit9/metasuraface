@@ -1,0 +1,70 @@
+[
+  {
+    "halfOrder": 3,
+    "transmission": [
+      0.85799504362494428,
+      0.99100719194383879
+    ],
+    "referenceFEMTransmission": [
+      0.89756528080981,
+      0.99585675941789142
+    ],
+    "maximumPowerDifference": 0.039570237184865742,
+    "complexPhaseDifferenceMagnitude": [
+      0.17183227846634469,
+      0.49039997111583711
+    ],
+    "maximumComplexDifference": 0.49039997111583711
+  },
+  {
+    "halfOrder": 5,
+    "transmission": [
+      0.86904872551189682,
+      0.99455752450305057
+    ],
+    "referenceFEMTransmission": [
+      0.89756528080981,
+      0.99585675941789142
+    ],
+    "maximumPowerDifference": 0.028516555297913193,
+    "complexPhaseDifferenceMagnitude": [
+      0.136967650884899,
+      0.26128940741586854
+    ],
+    "maximumComplexDifference": 0.26128940741586854
+  },
+  {
+    "halfOrder": 7,
+    "transmission": [
+      0.88012851780009926,
+      0.99525614757577541
+    ],
+    "referenceFEMTransmission": [
+      0.89756528080981,
+      0.99585675941789142
+    ],
+    "maximumPowerDifference": 0.017436763009710754,
+    "complexPhaseDifferenceMagnitude": [
+      0.09173915157943667,
+      0.19338892242951408
+    ],
+    "maximumComplexDifference": 0.19338892242951408
+  },
+  {
+    "halfOrder": 9,
+    "transmission": [
+      0.88452009187141178,
+      0.99554307325505309
+    ],
+    "referenceFEMTransmission": [
+      0.89756528080981,
+      0.99585675941789142
+    ],
+    "maximumPowerDifference": 0.013045188938398233,
+    "complexPhaseDifferenceMagnitude": [
+      0.0740372940613566,
+      0.16465553041611622
+    ],
+    "maximumComplexDifference": 0.16465553041611622
+  }
+]

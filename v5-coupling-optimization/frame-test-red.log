@@ -1,0 +1,6 @@
+{Unrecognized function or variable 'mpg_harmonic_frame'.
+
+Error in test_mpg_harmonic_frame (line 3)
+[vx,vy,meta]=mpg_harmonic_frame(pin,bx,by,1e-10,1000);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

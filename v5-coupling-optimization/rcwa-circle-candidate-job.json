@@ -1,0 +1,12 @@
+{
+  "cases": [
+    {
+      "model": "v5-coupling-optimization/c5-bias-xp05-yp10-proposal.json",
+      "name": "c5-bias-xp05-yp10"
+    }
+  ],
+  "halfOrders": [
+    33,
+    37
+  ]
+}

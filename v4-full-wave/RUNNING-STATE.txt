@@ -1,0 +1,66 @@
+CURRENT OVERRIDE: Active run is MpgRoughSolve.class, exec session6994, log pml-full-y-rough-solve.log, 925326 DOF quadratic mesh220/110nm. The older 2.89M run/session86817 was STOPPED for resource limits and has NO completed solution. Do not restart it. User asked ETA at23:38 Bangkok; answered15-25min for rough result+report, not final converged design.
+Current task: user requested autonomous continuation of the MPG metasurface design.
+Language: Thai. Explain plainly, use honest scientific qualifications, no permission questions.
+
+OLD STOPPED RUN (do not restart):
+  MpgPml.class, case pml-full-y-coarse, period 3600 nm, order 2, global mesh140nm/Ti70nm
+  COMSOL process PID10852, exec session86817
+  Log: pml-full-y-coarse.log
+  At 2026-11-26 23:04 Bangkok: factorization65%, 2,886,078 DOF, ~9.3GB physical RAM.
+  CPU time still advancing; expected to take more minutes. Do not call progress a convergence result.
+  Fields will be saved to pml-full-y-coarse-solved.mph BEFORE Fourier postprocessing.
+  Fourier data will be saved to pml-full-y-coarse-results.csv.
+
+NEXT STEPS AFTER RUN:
+  node ../analyze-v4-pml.cjs pml-full-y-rough
+  node ../compare-v4-full.cjs
+  node ../build-v4-visual-data.cjs
+  node ../check-v4.cjs
+  node ../write-v4-report.cjs
+  Inspect numerical passivity, selected orders and zero order. Report this as quadratic full-wave ROUGH PILOT only. compare-v4-full.cjs now prefers completed rough data and reads the actual mesh bounds and DOF.
+  Update/verify visualization and assemble a V4 results ZIP and report for the user.
+  A second X input would allow a full Jones/instrument matrix; this milestone has only Y input and must not claim full-Stokes validation.
+
+IMPORTANT INPUTS:
+  pml-full-y-coarse-input.csv / config.txt / source.java are snapshots of the active full run.
+  The generic pml-input.csv and pml-config.txt have since been changed to pml-mixed-check.
+  Never rerun the full case without restoring its snapshots first, or load its configured .mph.
+  Materials: nTiO2=2.483, nSiO2=1.4642, k=0; lambda460.7nm; semi-infinite silica output; no backside coating or finite aperture.
+  Current sheet at z1100nm, Js_y=-2/Zair A/m, incident field magnitude1V/m. Measurement z=-600nm.
+  PML top/bottom600nm. Positive Fourier kernel defines physical transverse +k under exp(+i omega t).
+  The old negative-kernel local model requires order-sign reversal when comparing per-channel powers.
+
+COMPLETED EVIDENCE:
+  V3 geometry: 144 pillars, 9 canonical dimensions, p300nm, 3.6um supercell, h600nm; unchanged during verification.
+  Mixed 2x2 patch from sites122,123,134,135:
+    local zero power .0028895748; quadratic FEM finer zero power .2136233391
+    coarse/fine mesh change .0001777492 (0.017775 percentage points)
+    R+T1.0000000093
+  Identical-pillar 225x90nm control:
+    complex amplitude error .001532 vs single-pillar library; zero power .9958074246
+  PML control zero power .9939266170 (0.1881 percentage points from port control)
+  PML mixed patch zero .2046973090, modal totalT .7549635180
+    vs finer port zero .2136233391 and totalT .7523977569
+    supports same qualitative coupling finding, with ~0.89pp boundary/mesh uncertainty on zero power.
+  All outputs and independent scripts are in ../ and this folder.
+
+DO NOT USE rawFluxT as reported transmission: derivative-based flux on the coarse mesh disagrees with modal E-field powers (control1.0838 vs modal.9939). It is a diagnostic, not energy closure.
+  analyze-v4-pml.cjs computes powers with n[cos(theta)|E_TE|^2+|E_TM|^2/cos(theta)].
+  No artificial rescaling by control results has been applied.
+
+FAILED/STOPPED FULL PORT FORMULATION:
+  1228 radiation modes plus ~664k first-order field DOF approached RAM exhaustion; stopped its own process.
+  Its first manual mesh also failed periodic face compatibility, corrected with CopyFace.
+  Do not reuse the old full-pilot-compiled model or treat it as solved.
+
+VISUAL:
+  C:/Users/User/.codex/visualizations/2026/11/14/01a1d912-e20c-7d41-9b89-e2891ed79707/mpg-neighbor-coupling.html
+  Currently cases control and mixed; build-v4-visual-data.cjs adds full once comparison JSON exists.
+  Reload the full visualize skill before creating or updating a visualization after compaction.
+  Return visualize content reference in final, not a download link.
+  Mock interaction checks pass320/736px; browser rendering has NOT been inspected.
+
+HISTORICAL: the 2,886,078 DOF run was later stopped at70% after sustained disk paging. A default MG/GMRES small-patch check diverged; its result is NOT accepted. The active 925326 DOF job uses direct PARDISO, OOC core target1500MB/min1835MB, four cores. Prepared mesh144405 tets. Log progressing42% at23:38,50% subsequently. All current full-field data must come from pml-full-y-rough, not the stopped coarse case.
+Additional completed check: pml-square150-check matches the actual square150nm library phase up to common minus sign, amplitude difference.0025868; see square-phase-reference.json.
+After full rough finishes: export full field image by setting field-image-case.txt=pml-full-y-rough and running MpgFieldImage.class. That helper saves a 1000x850 field PNG and a viewable .mph with plot/units. Small mixed-patch image already inspected.
+Primary full pipeline commands after analyze: compare-v4-full.cjs -> build-v4-visual-data.cjs -> check-v4.cjs -> write-v4-report.cjs. Refresh source/report filenames to rough if needed. Prepare V4 ZIP with successful numerical results, actual model and own scripts; exclude scratch and unsolved/aborted huge models.

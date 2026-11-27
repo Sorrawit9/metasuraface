@@ -1,0 +1,177 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 23:35:37 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgRoughSolve.class
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 11:35:57 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 574/578 583/587
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   1 % - Compile Equations: Wavelength Domain
+Memory: 674/674 704/704
+           Current Progress:   1 % - Creating visualization mesh
+Memory: 763/768 786/791
+Time: 11 s.
+Physical memory: 768 MB
+Virtual memory: 791 MB
+Ended at Nov 26, 2026, 11:36:08 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 11:36:08 PM.
+           Current Progress:   1 % - Dependent Variables 1
+Memory: 863/864 882/883
+Solution time: 0 s.
+Physical memory: 864 MB
+Virtual memory: 883 MB
+Ended at Nov 26, 2026, 11:36:08 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 11:36:08 PM.
+           Current Progress:   2 % - Stationary Solver 1
+Memory: 823/872 840/889
+Linear solver
+Number of degrees of freedom solved for: 925326.
+-          Current Progress:  12 % - Assembling residual
+Memory: 831/872 849/889
+-          Current Progress:  13 % - Assembling sparsity pattern
+Memory: 857/872 873/889
+-          Current Progress:  14 % - Assembling sparsity pattern
+Memory: 946/976 972/1004
+-          Current Progress:  16 % - Assembling sparsity pattern
+Memory: 1025/1025 1057/1057
+--         Current Progress:  21 % - Assembling matrices
+Memory: 1840/1840 2225/2225
+--         Current Progress:  22 % - Assembling matrices
+Memory: 1804/2094 1903/2225
+--         Current Progress:  23 % - Assembling matrices
+--         Current Progress:  25 % - Assembling matrices
+Memory: 1798/2094 1897/2225
+--         Current Progress:  28 % - Assembling matrices
+---        Current Progress:  31 % - Assembling matrices
+---        Current Progress:  31 % - 
+Memory: 1936/2103 2065/2250
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 4e+06
+Explicit-Orthonormal null-space function used.
+---        Current Progress:  31 % - Matrix factorization
+Memory: 1697/2195 1736/2250
+Information: PARDISO in core memory increased to 1835 MB.
+---        Current Progress:  32 % - Matrix factorization
+Memory: 3403/3495 4735/4735
+---        Current Progress:  33 % - Matrix factorization
+Memory: 3407/3495 4735/4735
+---        Current Progress:  34 % - Matrix factorization
+Memory: 3410/3495 4737/4737
+---        Current Progress:  35 % - Matrix factorization
+Memory: 3412/3495 4737/4737
+---        Current Progress:  36 % - Matrix factorization
+Memory: 3415/3495 4738/4738
+---        Current Progress:  37 % - Matrix factorization
+Memory: 3418/3495 4738/4738
+---        Current Progress:  38 % - Matrix factorization
+Memory: 3420/3495 4738/4738
+---        Current Progress:  39 % - Matrix factorization
+Memory: 3422/3495 4738/4738
+----       Current Progress:  40 % - Matrix factorization
+Memory: 3423/3495 4738/4738
+----       Current Progress:  41 % - Matrix factorization
+Memory: 3427/3495 4739/4739
+----       Current Progress:  42 % - Matrix factorization
+Memory: 3429/3495 4739/4739
+----       Current Progress:  43 % - Matrix factorization
+Memory: 3430/3495 4739/4739
+----       Current Progress:  44 % - Matrix factorization
+Memory: 3432/3495 4739/4739
+----       Current Progress:  45 % - Matrix factorization
+Memory: 3434/3495 4739/4739
+----       Current Progress:  46 % - Matrix factorization
+Memory: 3436/3495 4739/4739
+----       Current Progress:  47 % - Matrix factorization
+Memory: 3437/3495 4739/4739
+----       Current Progress:  48 % - Matrix factorization
+Memory: 3439/3495 4739/4739
+----       Current Progress:  49 % - Matrix factorization
+Memory: 3441/3495 4739/4739
+-----      Current Progress:  50 % - Matrix factorization
+Memory: 3442/3495 4739/4739
+-----      Current Progress:  51 % - Matrix factorization
+Memory: 3444/3495 4739/4739
+-----      Current Progress:  52 % - Matrix factorization
+Memory: 3446/3495 4739/4739
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 3447/3495 4739/4739
+-----      Current Progress:  54 % - Matrix factorization
+Memory: 3449/3495 4739/4739
+-----      Current Progress:  55 % - Matrix factorization
+Memory: 3450/3495 4739/4739
+-----      Current Progress:  56 % - Matrix factorization
+Memory: 3457/3495 4739/4739
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 3462/3495 4739/4739
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 3465/3495 4739/4739
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 3484/3495 4739/4739
+------     Current Progress:  60 % - Matrix factorization
+------     Current Progress:  61 % - Matrix factorization
+Memory: 3480/3495 4739/4739
+------     Current Progress:  62 % - Matrix factorization
+Memory: 3484/3495 4739/4739
+------     Current Progress:  63 % - Matrix factorization
+------     Current Progress:  64 % - Matrix factorization
+------     Current Progress:  65 % - Matrix factorization
+------     Current Progress:  66 % - Matrix factorization
+------     Current Progress:  67 % - Matrix factorization
+Memory: 3495/3495 4739/4739
+------     Current Progress:  68 % - Matrix factorization
+------     Current Progress:  69 % - Matrix factorization
+-------    Current Progress:  70 % - Matrix factorization
+-------    Current Progress:  71 % - Matrix factorization
+-------    Current Progress:  72 % - Matrix factorization
+-------    Current Progress:  73 % - Matrix factorization
+Memory: 3496/3496 4740/4740
+-------    Current Progress:  74 % - Matrix factorization
+-------    Current Progress:  75 % - Matrix factorization
+-------    Current Progress:  76 % - Matrix factorization
+-------    Current Progress:  77 % - Matrix factorization
+Memory: 3494/3496 4740/4740
+-------    Current Progress:  78 % - Matrix factorization
+Memory: 3498/3498 4740/4740
+-------    Current Progress:  79 % - Matrix factorization
+--------   Current Progress:  80 % - Matrix factorization
+--------   Current Progress:  81 % - Matrix factorization
+--------   Current Progress:  82 % - Matrix factorization
+--------   Current Progress:  83 % - Matrix factorization
+--------   Current Progress:  84 % - Matrix factorization
+--------   Current Progress:  85 % - Matrix factorization
+--------   Current Progress:  86 % - Matrix factorization
+Memory: 3118/3498 4740/4740
+--------   Current Progress:  87 % - Matrix factorization
+Memory: 2791/3498 4746/4746
+--------   Current Progress:  88 % - Matrix factorization
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 2799/3498 4752/4752
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 2800/3498 4752/4752
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+---------- Current Progress: 100 % - Solving linear system
+Memory: 1484/3498 4809/4809
+   1        0.97   1.0000000        0.97    1    1    1  4.2e-12  1.2e-11
+---------- Current Progress: 100 % - 
+Memory: 2168/3498 5004/5004
+Solution time: 1931 s. (32 minutes, 11 seconds)
+Physical memory: 3.5 GB
+Virtual memory: 5 GB
+Ended at Nov 27, 2026, 12:08:19 AM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+Class run time: 1974 s.
+Total time: 1974 s.

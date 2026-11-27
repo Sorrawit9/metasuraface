@@ -1,0 +1,142 @@
+{
+  "name": "rcwa-baseline-p300-m17",
+  "solver": "Independent classical vector RCWA, exact rotated-rectangle Fourier geometry",
+  "halfOrder": 17,
+  "harmonicCount": 1225,
+  "periodNm": 3600,
+  "sourceReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "budgets": {
+    "Y": {
+      "transmission": 0.9535773815006604,
+      "reflection": 0.04642261849932164,
+      "closure": 0.999999999999982,
+      "closureError": -1.7985612998927536e-14,
+      "selectedFour": 0.5466313320634901,
+      "zero": 0.016172337466800326,
+      "otherTransmission": 0.39077371197036936
+    },
+    "X": {
+      "transmission": 0.9448749929781582,
+      "reflection": 0.05512500702185048,
+      "closure": 1.0000000000000087,
+      "closureError": 8.659739592076221e-15,
+      "selectedFour": 0.545003591585386,
+      "zero": 0.015179087231110448,
+      "otherTransmission": 0.3846923141616612
+    }
+  },
+  "instrument": {
+    "orders": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "matrix": [
+      [
+        0.14044441952658243,
+        -0.07374550967969212,
+        0.07623892674257232,
+        -0.09107763524226882
+      ],
+      [
+        0.1350094621822695,
+        -0.06905142274169712,
+        -0.07139719999117355,
+        0.09083473721699248
+      ],
+      [
+        0.12673731418646378,
+        0.06618337519329737,
+        0.07015397741179552,
+        0.08081014675373224
+      ],
+      [
+        0.14362626592912237,
+        0.07579968698903984,
+        -0.08260612521890429,
+        -0.08937738759451991
+      ]
+    ],
+    "inverse": [
+      [
+        1.8252312110199524,
+        1.8282136318233748,
+        1.9373130674926096,
+        1.749683223620078
+      ],
+      [
+        -3.37124824596931,
+        -3.5937742472594727,
+        3.857546792678676,
+        3.270790397706808
+      ],
+      [
+        3.1279789415155492,
+        -3.315130119640627,
+        3.7022219068186284,
+        -3.20932184810508
+      ],
+      [
+        -2.8170283940040366,
+        2.954019971872095,
+        2.962982941825017,
+        -2.63674076374326
+      ]
+    ],
+    "condition2": 1.9978598006127473,
+    "unpolarizedSelectedPower": 0.545817461824438,
+    "analyzers": [
+      {
+        "diattenuation": 0.9954591836864031,
+        "normalizedStokes": [
+          -0.5250867918303728,
+          0.542840555712805,
+          -0.6484959356112417
+        ],
+        "unpolarizedCoefficient": 0.14044441952658243
+      },
+      {
+        "diattenuation": 0.996951988740408,
+        "normalizedStokes": [
+          -0.5114561722235014,
+          -0.5288310821858084,
+          0.6728027484055974
+        ],
+        "unpolarizedCoefficient": 0.1350094621822695
+      },
+      {
+        "diattenuation": 0.9928068299735127,
+        "normalizedStokes": [
+          0.5222090717176181,
+          0.5535384575735971,
+          0.6376192147707924
+        ],
+        "unpolarizedCoefficient": 0.12673731418646378
+      },
+      {
+        "diattenuation": 0.9982819095550796,
+        "normalizedStokes": [
+          0.5277564413353611,
+          -0.5751463681418084,
+          -0.6222913825429846
+        ],
+        "unpolarizedCoefficient": 0.14362626592912237
+      }
+    ],
+    "convention": "I=|Ex|²+|Ey|²; Q=|Ex|²-|Ey|²; U=2Re(conjEx Ey); V=2Im(conjEx Ey)"
+  },
+  "qualification": "Energy closure alone is not a convergence test. Compare increasing harmonic truncations; finite aperture, materials and fabrication remain outside this model."
+}

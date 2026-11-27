@@ -1,0 +1,10 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:50:43 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgIncidentRead.class
+Class run time: 10 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgIncidentRead_IncidentRead.mph
+Save time: 1 s.
+Total time: 12 s.

@@ -1,0 +1,42 @@
+{
+  "purpose": "Numerical implementation and preliminary consistency checks, NOT an astronomy-accuracy or fabrication acceptance test",
+  "control": {
+    "amplitudeError": 0.0015321429302979238,
+    "energySum": 0.9999999999917322
+  },
+  "mixedPatch": {
+    "originalSites": [
+      122,
+      123,
+      134,
+      135
+    ],
+    "localZeroPower": 0.0028895747815835954,
+    "fineFEMZeroPower": 0.21362333905550113,
+    "zeroPowerDifference": 0.21073376427391755,
+    "meshChangeAbsolutePower": 0.00017774922498395296,
+    "fineEnergySum": 1.000000009336902,
+    "pmlZeroPower": 0.20469730898145688,
+    "pmlVsPortZeroDifference": 0.008926030074044244,
+    "pmlVsPortTotalTransmissionDifference": 0.002565761161004154
+  },
+  "pmlControl": {
+    "portZeroPower": 0.9958074246197007,
+    "absoluteDifference": 0.0018808076174273713
+  },
+  "fullPilot": {
+    "selectedFourPower": 0.472085512908226,
+    "zeroPower": 0.0011075077695919871,
+    "modalTransmission": 0.7795533540751124,
+    "meshConvergenceChecked": false,
+    "allPolarizationsChecked": false
+  },
+  "interaction": {
+    "widths": [
+      320,
+      736
+    ],
+    "allCasesUpdated": true,
+    "browserRenderInspected": false
+  }
+}

@@ -1,0 +1,31 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 22:24:49 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgPatchV4.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 373/373 385/385
+           Current Progress:   0 % - Block
+Memory: 381/381 393/393
+           Current Progress:   2 % - Block 2
+Memory: 387/387 396/396
+           Current Progress:   4 % - Block 1
+Memory: 387/387 397/397
+           Current Progress:   5 % - Rotate 1
+--         Current Progress:  23 % - Block 2a
+Memory: 388/388 397/397
+--         Current Progress:  25 % - Rotate 2
+----       Current Progress:  43 % - Block 3
+----       Current Progress:  45 % - Rotate 3
+Memory: 390/390 399/399
+------     Current Progress:  63 % - Block 4
+------     Current Progress:  64 % - Rotate 4
+--------   Current Progress:  82 % - Form Union
+--------   Current Progress:  82 % - Performing Boolean operation
+Memory: 396/396 402/402
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 398/398 402/402
+Class run time: 5 s.
+Total time: 5 s.

@@ -1,0 +1,20 @@
+MPG metasurface preliminary geometry specification
+Purpose: four-channel full-Stokes analyzer at 460.7 nm; NOT a focusing lens.
+Proposed materials: TiO2 pillars, fused-silica substrate, air superstrate.
+Material optical constants must be measured or sourced for the actual deposited film.
+Square grid pitch: 357.5 nm. Supercell: 12 x 12 = 144 pillars, 4290 x 4290 nm.
+Local eigenaxis convention: theta is the angle from +x of the axis carrying target phaseX, independent of whether its dimension is longer.
+Geometry seed: rectangular cross section L=200 nm, W=100 nm; h=600 nm. This is an arbitrary initial geometry, NOT fitted to the target phases.
+Each position and orientation follows phase-map.csv. Optimized phiX and phiY remain targets, NOT achieved by these seed dimensions.
+Height sweep: 500, 600, 700 nm. Dimension sweep: L and W independently 70..230 nm in 10 nm increments. 867 unsolved cases.
+The design must select ONE common height after comparing phase coverage, transmission and fabrication constraints.
+Conservative in-plane bounding-circle clearance of all sweep cases exceeds 20 nm; fabrication feasibility is not established.
+Required solver: 3D Maxwell frequency-domain FEM/FDTD or converged RCWA. Single-pillar periodic cells are only a local approximation.
+Excite orthogonal linear inputs; collect complex transmitted Jones coefficients with a common reference plane and power normalization.
+Include all propagating reflected/transmitted orders in energy balance. Pitch can support substrate diffraction; do not assume zero order is the only propagating channel.
+Fit the full complex Jones matrices to the desired per-site matrices. Simple phase matching neglecting amplitudes is insufficient.
+Check orientation dependence by rotated-pillar simulations; exact rotational covariance is not guaranteed on a square lattice.
+Then simulate the COMPLETE 4.29 um supercell with periodic lateral boundaries, substrate/air ports or PML, and all desired diffraction orders.
+Verify energy conservation, Fourier-order convergence, mesh convergence, four-channel analyzer vectors and matrix conditioning.
+Previous 84.6 percent is the ideal phase-only model, NOT a prediction for this seed geometry.
+No electromagnetic simulation has been run for this geometry.

@@ -1,0 +1,7 @@
+const fs=require('fs'),path=require('path');const dir=path.join(__dirname,'v4-full-wave'),r=JSON.parse(fs.readFileSync(path.join(__dirname,'v3-fem-300nm/finalized-result.json'),'utf8'));
+fs.mkdirSync(dir,{recursive:true});const ids=[122,123,134,135],cols=['site','column','row','xNm','yNm','dxNm','dyNm','heightNm','thetaDeg','phiXRad','phiYRad','tx','ty','libraryIndex'];
+const sites=ids.map((id,i)=>({...r.sites[id-1],column:i%2,row:Math.floor(i/2),xNm:(i%2+.5)*300,yNm:(Math.floor(i/2)+.5)*300}));
+fs.writeFileSync(path.join(dir,'patch-2x2-dimensions.csv'),cols.join(',')+'\n'+sites.map(s=>cols.map(k=>s[k]).join(',')).join('\n')+'\n');
+let src=fs.readFileSync(path.join(__dirname,'MpgSupercellV3.java'),'utf8').replaceAll('MpgSupercellV3','MpgPatchV4').replaceAll('v3-fem-300nm/','v4-full-wave/').replace('final-pillar-dimensions.csv','patch-2x2-dimensions.csv').replaceAll('3600','600').replaceAll('3601','601').replaceAll('pillar.length!=144','pillar.length!=4').replaceAll('144-pillar','4-pillar').replaceAll('144 pillar','4 pillar').replace('supercell-144-pillars-UNSOLVED.mph','patch-2x2-UNSOLVED.mph');
+fs.writeFileSync(path.join(__dirname,'MpgPatchV4.java'),src);
+fs.writeFileSync(path.join(dir,'patch-selection.json'),JSON.stringify({originalSites:ids,selection:'Highest sum of pairwise differences in dimensions and orientation among contiguous 2x2 neighborhoods',limitation:'Artificial 2x2 periodic repetition, not the full 12x12 device',sites},null,2));console.log('Prepared representative mixed-neighbor patch: '+ids.join(','));

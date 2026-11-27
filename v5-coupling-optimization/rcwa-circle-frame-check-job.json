@@ -1,0 +1,15 @@
+{
+  "halfOrders": [
+    33
+  ],
+  "cases": [
+    {
+      "name": "c25-baseline-p300",
+      "model": "v5-coupling-optimization/c25-baseline-p300-proposal.json"
+    },
+    {
+      "name": "c25-bias-xp05-yp10",
+      "model": "v5-coupling-optimization/c25-bias-xp05-yp10-proposal.json"
+    }
+  ]
+}

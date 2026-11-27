@@ -1,0 +1,23 @@
+{
+  "purpose": "Preliminary full-field ranking; photon noise assumes ideal calibration and Poisson counts. Harmonic convergence and independent checks remain separate.",
+  "halfOrder": 29,
+  "rank": [
+    {
+      "label": "d5-baseline-p300",
+      "name": "rcwa-d5-baseline-p300-m29",
+      "halfOrder": 29,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6839536378628536,
+      "condition2": 2.032110685843247,
+      "minDiattenuation": 0.9981019093474095,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.983159909542234,
+      "photonInformationScore": 0.16713576356285437,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002440557936648306,
+        0.002146938570577889,
+        0.0018373599536860453
+      ],
+      "maximumEnergyResidual": 0.004047579578777105
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+MPG verification and redesign, steps 1-4
+Authorization: user requested autonomous completion through redesign and full-wave retest.
+Decisions: retain lambda460.7nm, TiO2 h600nm, p300nm, 12x12 cell, and silica substrate. Use native COMSOL FEM and independent complex-field analysis.
+1. Export reflection and transmission modes from original solved Y case; test source subtraction on controls. Refine mesh and vary PML scaling; report convergence rather than assume it.
+2. Resolve energy budget with directional modal powers; distinguish numerical residual from physical loss.
+3. Solve X and Y with shared geometry and phase reference. Build general (not symmetric) modal Jones and full-Stokes instrument matrices; test independent input states and conditioning.
+4. Optimize constrained geometry/orientations using a full-field-informed surrogate with a trust region, then rerun joint Maxwell model for both bases. Accept improvement only if confirmed using identical numerical settings. Preserve original baseline and all failed attempts.
+Completion: deliver revised geometry CSV/GDS, reproducible simulation/analysis sources, numerical checks, before-after figures, and an honest report. If an acceptance criterion fails, iterate or state the demonstrated physical limitation without calling it passed.
+Convergence target: selected four-order power change <=2 percentage points across refinements; energy closure within2%; PML sensitivity <=1pp. These are engineering screening thresholds, not astronomy precision qualification.
+Ledger: planning completed; previous heavy runs stopped remain excluded. No other applications will be stopped.

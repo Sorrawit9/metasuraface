@@ -1,0 +1,76 @@
+{
+  "originalSites": [
+    122,
+    123,
+    134,
+    135
+  ],
+  "selection": "Highest sum of pairwise differences in dimensions and orientation among contiguous 2x2 neighborhoods",
+  "limitation": "Artificial 2x2 periodic repetition, not the full 12x12 device",
+  "sites": [
+    {
+      "site": 122,
+      "column": 0,
+      "row": 0,
+      "xNm": 150,
+      "yNm": 150,
+      "dxNm": 195,
+      "dyNm": 90,
+      "heightNm": 600,
+      "thetaDeg": 45.5,
+      "phiXRad": 2.099161654146395,
+      "phiYRad": -1.129123774617952,
+      "tx": 0.9966351889643444,
+      "ty": 0.9962099542273386,
+      "libraryIndex": 51
+    },
+    {
+      "site": 123,
+      "column": 1,
+      "row": 0,
+      "xNm": 450,
+      "yNm": 150,
+      "dxNm": 150,
+      "dyNm": 150,
+      "heightNm": 600,
+      "thetaDeg": 0,
+      "phiXRad": 2.079072073358346,
+      "phiYRad": 2.079072073358346,
+      "tx": 0.965743738074744,
+      "ty": 0.965743738074744,
+      "libraryIndex": 36
+    },
+    {
+      "site": 134,
+      "column": 0,
+      "row": 1,
+      "xNm": 150,
+      "yNm": 450,
+      "dxNm": 105,
+      "dyNm": 105,
+      "heightNm": 600,
+      "thetaDeg": 0,
+      "phiXRad": -0.7553113835371297,
+      "phiYRad": -0.7553113835371297,
+      "tx": 0.9928248828889917,
+      "ty": 0.9928248828889917,
+      "libraryIndex": 11
+    },
+    {
+      "site": 135,
+      "column": 1,
+      "row": 1,
+      "xNm": 450,
+      "yNm": 450,
+      "dxNm": 195,
+      "dyNm": 90,
+      "heightNm": 600,
+      "thetaDeg": 135.5,
+      "phiXRad": 2.099161654146395,
+      "phiYRad": -1.129123774617952,
+      "tx": 0.9966351889643444,
+      "ty": 0.9962099542273386,
+      "libraryIndex": 51
+    }
+  ]
+}

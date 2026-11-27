@@ -141,4 +141,4 @@ Condition number ที่ M=${M} ของแบบเดิม ${base.conditio
 
 สำหรับการใช้งานในกล้องจริง ตัวอย่างจาก [งาน SIMPol](https://arxiv.org/html/2506.06245v1) แยกการทดสอบตัวเกรตติงออกจากการสอบเทียบเมื่อติดตั้งเข้าชุดกล้องและกล้องโทรทรรศน์ การเปรียบเทียบในรายงานนี้อยู่ที่ระดับตัวเกรตติง
 `;
-fs.writeFileSync(path.join(__dirname, 'V5-DETAILED-AUDIT-TH.md'), report.replace(/\n{3,}/g, '\n\n'));
+fs.writeFileSync(path.join(__dirname, 'docs', 'V5-AUDIT-TH.md'), report.replace(/\n{3,}/g, '\n\n'));

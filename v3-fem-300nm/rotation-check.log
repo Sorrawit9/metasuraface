@@ -1,0 +1,252 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 21:19:39 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgRotationCheck.class
+           Current Progress:   0 % - Block 3
+Memory: 580/580 593/593
+           Current Progress:   5 % - Rotate
+Memory: 578/580 589/593
+-----      Current Progress:  52 % - Form Union
+Memory: 580/580 591/593
+-----      Current Progress:  52 % - Performing Boolean operation
+Memory: 581/584 589/593
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 578/584 584/593
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 594/595 607/608
+           Current Progress:   0 % - Free tetrahedral
+Memory: 583/595 596/608
+Number of vertex elements: 20
+Number of edge elements: 248
+Number of boundary elements: 1984
+Number of elements: 12389
+Minimum element quality: 0.2278
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 597/597 607/608
+           Current Progress:   1 % - Generating equations
+Memory: 607/611 615/619
+           Current Progress:   2 % - Generating equations
+Memory: 678/684 687/694
+           Current Progress:   3 % - Generating equations
+Memory: 677/684 686/694
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 9:19:45 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   4 % - Compile Equations: Wavelength Domain
+Memory: 813/813 811/811
+Time: 1 s.
+Physical memory: 825 MB
+Virtual memory: 822 MB
+Ended at Nov 26, 2026, 9:19:45 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 9:19:45 PM.
+           Current Progress:   4 % - Dependent Variables 1
+Memory: 819/833 815/834
+Solution time: 0 s.
+Physical memory: 833 MB
+Virtual memory: 834 MB
+Ended at Nov 26, 2026, 9:19:45 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 9:19:45 PM.
+Linear solver
+Number of degrees of freedom solved for: 81502.
+---        Current Progress:  33 % - Assembling matrices
+Memory: 982/982 1006/1006
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 9.8e+06
+S-Parameter (comp1.Sparam1): 0.0027
+S-Parameter (comp1.Sparam2): 0.0026
+S-Parameter (comp1.Sparam3): 0.0031
+S-Parameter (comp1.Sparam4): 0.0031
+Explicit-Orthonormal null-space function used.
+---        Current Progress:  33 % - Matrix factorization
+Memory: 1031/1036 1067/1073
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 1489/1489 1790/1790
+------     Current Progress:  67 % - Matrix factorization
+Memory: 1523/1714 1853/1907
+--------   Current Progress:  88 % - Matrix factorization
+Memory: 1589/1714 1746/1907
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+   1        0.99   1.0000000        0.99    1    1    1  6.5e-13  2.7e-12
+---------- Current Progress: 100 % - 
+Memory: 850/1714 939/1907
+Solution time: 2 s.
+Physical memory: 1.71 GB
+Virtual memory: 1.91 GB
+Ended at Nov 26, 2026, 9:19:48 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+           Current Progress:   0 % - Block 3
+Memory: 876/1714 967/1907
+           Current Progress:   5 % - Rotate
+Memory: 877/1714 968/1907
+-----      Current Progress:  52 % - Form Union
+Memory: 878/1714 968/1907
+-----      Current Progress:  52 % - Performing Boolean operation
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 879/1714 968/1907
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 888/1714 976/1907
+           Current Progress:   0 % - Free tetrahedral
+Memory: 888/1714 977/1907
+Number of vertex elements: 20
+Number of edge elements: 252
+Number of boundary elements: 1958
+Number of elements: 12167
+Minimum element quality: 0.2433
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 896/1714 984/1907
+           Current Progress:   2 % - Generating equations
+Memory: 890/1714 979/1907
+           Current Progress:   3 % - Study 1
+Memory: 903/1714 992/1907
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 9:19:49 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   3 % - Compile Equations: Wavelength Domain
+Memory: 901/1714 989/1907
+           Current Progress:   4 % - Compile Equations: Wavelength Domain
+Memory: 909/1714 997/1907
+Time: 1 s.
+Physical memory: 913 MB
+Virtual memory: 1000 MB
+Ended at Nov 26, 2026, 9:19:49 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 9:19:49 PM.
+           Current Progress:   4 % - Dependent Variables 1
+Memory: 913/1714 1001/1907
+Solution time: 0 s.
+Physical memory: 913 MB
+Virtual memory: 1001 MB
+Ended at Nov 26, 2026, 9:19:49 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 9:19:49 PM.
+Linear solver
+Number of degrees of freedom solved for: 80050.
+---        Current Progress:  33 % - Assembling matrices
+Memory: 1038/1714 1129/1907
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 1.1e+07
+S-Parameter (comp1.Sparam1): 0.0029
+S-Parameter (comp1.Sparam2): 0.003
+S-Parameter (comp1.Sparam3): 0.0035
+S-Parameter (comp1.Sparam4): 0.0035
+Explicit-Orthonormal null-space function used.
+---        Current Progress:  33 % - Matrix factorization
+Memory: 1068/1714 1170/1907
+----       Current Progress:  43 % - Matrix factorization
+Memory: 1239/1714 1781/1907
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 1694/1714 1891/1907
+-------    Current Progress:  78 % - Matrix factorization
+Memory: 1613/1714 1834/1908
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+---------- Current Progress: 100 % - Solving linear system
+Memory: 1570/1714 1709/1908
+   1           1   1.0000000           1    1    1    1  8.1e-13  2.6e-12
+---------- Current Progress: 100 % - 
+Memory: 930/1714 1017/1908
+Solution time: 2 s.
+Physical memory: 1.7 GB
+Virtual memory: 1.91 GB
+Ended at Nov 26, 2026, 9:19:51 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+           Current Progress:   0 % - Block 3
+Memory: 925/1714 1013/1908
+           Current Progress:   5 % - Rotate
+-----      Current Progress:  52 % - Form Union
+-----      Current Progress:  52 % - Performing Boolean operation
+Memory: 926/1714 1013/1908
+---------- Current Progress: 100 % - Updating selections
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 928/1714 1015/1908
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 938/1714 1025/1908
+           Current Progress:   0 % - Free tetrahedral
+Memory: 938/1714 1026/1908
+Number of vertex elements: 20
+Number of edge elements: 248
+Number of boundary elements: 1962
+Number of elements: 12043
+Minimum element quality: 0.2318
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 928/1714 1015/1908
+           Current Progress:   0 % - Study 1
+Memory: 1033/1714 1303/1908
+           Current Progress:   3 % - Study 1
+Memory: 961/1714 1048/1908
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 9:19:52 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   3 % - Compile Equations: Wavelength Domain
+Memory: 952/1714 1044/1908
+           Current Progress:   4 % - Compile Equations: Wavelength Domain
+Memory: 959/1714 1046/1908
+Time: 0 s.
+Physical memory: 966 MB
+Virtual memory: 1053 MB
+Ended at Nov 26, 2026, 9:19:52 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 9:19:52 PM.
+           Current Progress:   4 % - Dependent Variables 1
+Memory: 961/1714 1047/1908
+Solution time: 0 s.
+Physical memory: 961 MB
+Virtual memory: 1047 MB
+Ended at Nov 26, 2026, 9:19:52 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 9:19:52 PM.
+Linear solver
+Number of degrees of freedom solved for: 79288.
+---        Current Progress:  33 % - 
+Memory: 1088/1714 1174/1908
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 1.1e+07
+S-Parameter (comp1.Sparam1): 0.0031
+S-Parameter (comp1.Sparam2): 0.0031
+S-Parameter (comp1.Sparam3): 0.0036
+S-Parameter (comp1.Sparam4): 0.0036
+Explicit-Orthonormal null-space function used.
+---        Current Progress:  33 % - Matrix factorization
+Memory: 1117/1714 1219/1908
+----       Current Progress:  42 % - Matrix factorization
+Memory: 1382/1714 1823/1908
+------     Current Progress:  62 % - Matrix factorization
+Memory: 1646/1745 1862/1931
+-------    Current Progress:  78 % - Matrix factorization
+Memory: 1661/1745 1885/1964
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+---------- Current Progress: 100 % - Solving linear system
+Memory: 1634/1745 1776/1964
+   1           1   1.0000000           1    1    1    1  7.2e-13  2.8e-12
+---------- Current Progress: 100 % - 
+Memory: 1016/1745 1105/1964
+Solution time: 2 s.
+Physical memory: 1.75 GB
+Virtual memory: 1.96 GB
+Ended at Nov 26, 2026, 9:19:54 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+Class run time: 16 s.
+Total time: 16 s.

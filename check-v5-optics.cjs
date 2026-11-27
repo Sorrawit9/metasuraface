@@ -1,0 +1,12 @@
+const assert=require('assert'),{power,budget,instrument,condition2}=require('./v5-optics.cjs');
+assert(Math.abs(power([[1,0],[0,0]],0,0,3600,1.4642)-1.4642)<1e-12);
+const c=Math.sqrt(1-(460.7/(1.4642*3600))**2);
+assert(Math.abs(power([[0,0],[1,0]],1,0,3600,1.4642)-1.4642*c)<1e-12);
+assert(Math.abs(power([[1,0],[0,0]],1,0,3600,1.4642)-1.4642/c)<1e-12);
+assert.throws(()=>power([[1,0],[0,0]],20,0,3600,1.4642));
+const fake=new Map([['T_0_0_Ex',[Math.sqrt(.6/1.4642),0]],['T_0_0_Ey',[0,0]],['S_0_0_Ex',[1+Math.sqrt(.4),0]],['S_0_0_Ey',[0,0]]]);
+const b=budget(fake,[[1,0],[0,0]],3600);assert(Math.abs(b.transmission-.6)<1e-12);assert(Math.abs(b.reflection-.4)<1e-12);assert(Math.abs(b.closureError)<1e-12);
+assert(Math.abs(condition2([[1,0,0,0],[0,2,0,0],[0,0,3,0],[0,0,0,4]])-4)<1e-10);
+const angle=.47,cs=Math.cos(angle),sn=Math.sin(angle);assert(Math.abs(condition2([[cs,-sn,0,0],[2*sn,2*cs,0,0],[0,0,3*cs,-3*sn],[0,0,4*sn,4*cs]])-4)<1e-10);
+assert.equal(condition2([[1,0,0,0],[0,0,0,0],[0,0,1,0],[0,0,0,1]]),Infinity);
+console.log('V5 modal power, source subtraction, energy closure and condition-number checks passed');

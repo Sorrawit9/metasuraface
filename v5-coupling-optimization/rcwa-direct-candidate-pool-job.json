@@ -1,0 +1,23 @@
+{
+  "halfOrders": [
+    25
+  ],
+  "cases": [
+    {
+      "name": "d5-bias-xp00-yp10",
+      "model": "v5-coupling-optimization/d5-bias-xp00-yp10-proposal.json"
+    },
+    {
+      "name": "d5-bias-xp05-yp10",
+      "model": "v5-coupling-optimization/d5-bias-xp05-yp10-proposal.json"
+    },
+    {
+      "name": "d5-bias-xm10-yp05",
+      "model": "v5-coupling-optimization/d5-bias-xm10-yp05-proposal.json"
+    },
+    {
+      "name": "d5-bias-xp00-yp10-anglem02",
+      "model": "v5-coupling-optimization/d5-bias-xp00-yp10-anglem02-proposal.json"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 22:23:08 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgFullInspect.class
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 10:23:34 PM.
+Geometry shape function: Linear Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 1330/1338 1342/1358
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   8 % - Compile Equations: Wavelength Domain
+Memory: 2404/2404 2460/2460
+-----      Current Progress:  50 % - Compile Equations: Wavelength Domain
+Memory: 2404/2480 2434/2529
+-----      Current Progress:  50 % - Creating visualization mesh
+Memory: 2482/2484 2511/2529
+Time: 32 s.
+Physical memory: 2.48 GB
+Virtual memory: 2.53 GB
+Ended at Nov 26, 2026, 10:24:06 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 10:24:06 PM.
+-----      Current Progress:  50 % - Dependent Variables 1
+Memory: 2748/2748 2779/2779
+Solution time: 1 s.
+Physical memory: 2.75 GB
+Virtual memory: 2.78 GB
+Ended at Nov 26, 2026, 10:24:07 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+Class run time: 78 s.
+Total time: 78 s.

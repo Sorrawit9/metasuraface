@@ -1,0 +1,431 @@
+{
+  "purpose": "Preliminary full-field ranking; photon noise assumes ideal calibration and Poisson counts. Harmonic convergence and independent checks remain separate.",
+  "halfOrder": 13,
+  "rank": [
+    {
+      "label": "nv-bias-xp00-yp10",
+      "name": "rcwa-nv-bias-xp00-yp10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6514435670194983,
+      "condition2": 1.9391186742061541,
+      "minDiattenuation": 0.9922262370881434,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.651390104880562,
+      "photonInformationScore": 0.17694761491272673,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0023327263536562907,
+        0.0023665807623156976,
+        0.0018894364285309921
+      ],
+      "maximumEnergyResidual": 0.005674898230627612
+    },
+    {
+      "label": "nv-bias-xm10-yp05",
+      "name": "rcwa-nv-bias-xm10-yp05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6500157955341564,
+      "condition2": 1.9728714317952272,
+      "minDiattenuation": 0.9800654836679338,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.861364825185525,
+      "photonInformationScore": 0.17060872848301978,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002417205517719033,
+        0.002330170029341601,
+        0.0018885404918020244
+      ],
+      "maximumEnergyResidual": 0.004447786828800315
+    },
+    {
+      "label": "nv-bias-xp05-yp10",
+      "name": "rcwa-nv-bias-xp05-yp10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6711800376302958,
+      "condition2": 2.027356316175094,
+      "minDiattenuation": 0.9921742739369137,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.066582455392981,
+      "photonInformationScore": 0.16483745294041702,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002454801129134915,
+        0.0022911491472832088,
+        0.0018070295597035415
+      ],
+      "maximumEnergyResidual": 0.009557019278439549
+    },
+    {
+      "label": "nv-bias-xm05-yp10",
+      "name": "rcwa-nv-bias-xm05-yp10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6331330970295085,
+      "condition2": 1.9848688165290957,
+      "minDiattenuation": 0.9878569003830023,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.145194168430377,
+      "photonInformationScore": 0.16272878815404831,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.00227807803738403,
+        0.0024774014172933524,
+        0.0019407519846684474
+      ],
+      "maximumEnergyResidual": 0.006159176332032779
+    },
+    {
+      "label": "nv-bias-xm05-yp05",
+      "name": "rcwa-nv-bias-xm05-yp05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6500922356553271,
+      "condition2": 2.018949927583781,
+      "minDiattenuation": 0.9890120001966028,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.217946215676635,
+      "photonInformationScore": 0.1608248069883281,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002489613931103155,
+        0.002335567396991218,
+        0.001839979591298893
+      ],
+      "maximumEnergyResidual": 0.004992970782677908
+    },
+    {
+      "label": "nv-bias-xm10-ym05",
+      "name": "rcwa-nv-bias-xm10-ym05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.670015920751146,
+      "condition2": 2.0562008993885894,
+      "minDiattenuation": 0.9829733635002882,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.266292924838735,
+      "photonInformationScore": 0.1595839856186958,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0025004906599164207,
+        0.002350995657332614,
+        0.0017775307838267564
+      ],
+      "maximumEnergyResidual": 0.0058896739265670295
+    },
+    {
+      "label": "nv-bias-xm10-yp10",
+      "name": "rcwa-nv-bias-xm10-yp10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6237126134860271,
+      "condition2": 2.052008514004856,
+      "minDiattenuation": 0.9838075326485108,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.516835140740436,
+      "photonInformationScore": 0.15344871834311602,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0022463287535921216,
+        0.0025514726905283285,
+        0.001987512948426086
+      ],
+      "maximumEnergyResidual": 0.004679174363446337
+    },
+    {
+      "label": "nv-bias-xp00-yp05",
+      "name": "rcwa-nv-bias-xp00-yp05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6524013166146653,
+      "condition2": 2.072088439409223,
+      "minDiattenuation": 0.989774933752633,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.545267216288061,
+      "photonInformationScore": 0.1527821503622457,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002556815249361062,
+        0.0023179222962632314,
+        0.001813473118479811
+      ],
+      "maximumEnergyResidual": 0.003632161544744328
+    },
+    {
+      "label": "nv-bias-xm10-ym10",
+      "name": "rcwa-nv-bias-xm10-ym10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6513895957117156,
+      "condition2": 2.1008024256534488,
+      "minDiattenuation": 0.9868394203858908,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.605521829943854,
+      "photonInformationScore": 0.1513884937094364,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0025317251188626826,
+        0.00255750111093223,
+        0.0017404755420755277
+      ],
+      "maximumEnergyResidual": 0.006943774658668911
+    },
+    {
+      "label": "nv-bias-xp10-yp10",
+      "name": "rcwa-nv-bias-xp10-yp10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6805268656525179,
+      "condition2": 2.1533900973266515,
+      "minDiattenuation": 0.9898090862287464,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.7878797119478325,
+      "photonInformationScore": 0.14732140851580333,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0026023501340458567,
+        0.002250683252074927,
+        0.0017525544665770289
+      ],
+      "maximumEnergyResidual": 0.008448224192344478
+    },
+    {
+      "label": "nv-bias-xm05-ym05",
+      "name": "rcwa-nv-bias-xm05-ym05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6781909638085462,
+      "condition2": 2.198021093941327,
+      "minDiattenuation": 0.9876761731331288,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 7.10462393891849,
+      "photonInformationScore": 0.14075340350135776,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0026610221916899867,
+        0.0022970191721758217,
+        0.0017284072320624074
+      ],
+      "maximumEnergyResidual": 0.004907212682300877
+    },
+    {
+      "label": "nv-bias-xp05-yp05",
+      "name": "rcwa-nv-bias-xp05-yp05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6657630758414532,
+      "condition2": 2.190290933915261,
+      "minDiattenuation": 0.9870213411305324,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 7.179051437120603,
+      "photonInformationScore": 0.1392941684230477,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002677176815065423,
+        0.002241347846200029,
+        0.001779543387385722
+      ],
+      "maximumEnergyResidual": 0.004506115591217386
+    },
+    {
+      "label": "nv-bias-xm05-ym10",
+      "name": "rcwa-nv-bias-xm05-ym10-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6683300841765366,
+      "condition2": 2.2055822237378435,
+      "minDiattenuation": 0.981910917184295,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 7.224977114747286,
+      "photonInformationScore": 0.13840874290921235,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0026820380758413843,
+        0.002460513338310169,
+        0.0016871336641439759
+      ],
+      "maximumEnergyResidual": 0.005058106617125135
+    },
+    {
+      "label": "nv-bias-xm05-yp00",
+      "name": "rcwa-nv-bias-xm05-yp00-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6701084136888806,
+      "condition2": 2.2088403868329274,
+      "minDiattenuation": 0.9830092228303459,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 7.269486767635963,
+      "photonInformationScore": 0.13756129310971976,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0026942683904170616,
+        0.00220115650610712,
+        0.0017912202066804048
+      ],
+      "maximumEnergyResidual": 0.005153908372988125
+    },
+    {
+      "label": "nv-bias-xp00-yp00",
+      "name": "rcwa-nv-bias-xp00-yp00-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6642103223429561,
+      "condition2": 2.3202495024195633,
+      "minDiattenuation": 0.9878357993774215,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.077179354938611,
+      "photonInformationScore": 0.1238055955001881,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002841243630842732,
+        0.0022314477524290393,
+        0.0017524318385011633
+      ],
+      "maximumEnergyResidual": 0.005627548200728305
+    },
+    {
+      "label": "nv-bias-xp10-yp05",
+      "name": "rcwa-nv-bias-xp10-yp05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6817667259122651,
+      "condition2": 2.3698991953332533,
+      "minDiattenuation": 0.9827184818734933,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.213918100603852,
+      "photonInformationScore": 0.12174457886626412,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0028631246250061513,
+        0.002193261240548758,
+        0.0017252532238073543
+      ],
+      "maximumEnergyResidual": 0.006945788219517635
+    },
+    {
+      "label": "nv-bias-xp00-ym05",
+      "name": "rcwa-nv-bias-xp00-ym05-m13",
+      "halfOrder": 13,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6785177078564223,
+      "condition2": 2.3750039544305697,
+      "minDiattenuation": 0.9859324413443139,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.27011039593632,
+      "photonInformationScore": 0.12091737015885176,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002872980904019841,
+        0.002277379451819702,
+        0.0016859413949852971
+      ],
+      "maximumEnergyResidual": 0.00523697998862116
+    },
+    {
+      "label": "nv-bias-xm10-yp00",
+      "name": "rcwa-nv-bias-xm10-yp00-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6732750989105152,
+      "condition2": 2.054197154207929,
+      "minDiattenuation": 0.9783550919767056,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.233809985284223,
+      "photonInformationScore": 0.16041554079457657,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0024949288178739786,
+        0.002205229317836566,
+        0.00184965969454486
+      ],
+      "maximumEnergyResidual": 0.007031513095568154
+    },
+    {
+      "label": "nv-bias-xp00-ym10",
+      "name": "rcwa-nv-bias-xp00-ym10-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6751782300283703,
+      "condition2": 2.3728824372489212,
+      "minDiattenuation": 0.9796210282917444,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.264716181205696,
+      "photonInformationScore": 0.12099629050469284,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0028704315561003607,
+        0.002386357499845026,
+        0.001655933673075411
+      ],
+      "maximumEnergyResidual": 0.005847119145321877
+    },
+    {
+      "label": "nv-bias-xp05-yp00",
+      "name": "rcwa-nv-bias-xp05-yp00-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6623572884962903,
+      "condition2": 2.443934964301859,
+      "minDiattenuation": 0.9787309381467345,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.9194294161083,
+      "photonInformationScore": 0.11211479494349955,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0029857097885009304,
+        0.0022528550232623753,
+        0.0017281070956090608
+      ],
+      "maximumEnergyResidual": 0.003952067902442069
+    },
+    {
+      "label": "nv-bias-xp05-ym05",
+      "name": "rcwa-nv-bias-xp05-ym05-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6725226165524703,
+      "condition2": 2.538975046490122,
+      "minDiattenuation": 0.9804066640000314,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 9.451344067240068,
+      "photonInformationScore": 0.1058050572369031,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0030725065581250883,
+        0.002328903250212447,
+        0.0016510276006059352
+      ],
+      "maximumEnergyResidual": 0.0038334475166268422
+    },
+    {
+      "label": "nv-bias-xp10-yp00",
+      "name": "rcwa-nv-bias-xp10-yp00-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6727087029159841,
+      "condition2": 2.5940935961193254,
+      "minDiattenuation": 0.973271546407832,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 9.911523611929574,
+      "photonInformationScore": 0.1008926618301543,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.003145886235567647,
+        0.0021912032241418267,
+        0.0017164513431182284
+      ],
+      "maximumEnergyResidual": 0.0035983470942195783
+    },
+    {
+      "label": "nv-bias-xp05-ym10",
+      "name": "rcwa-nv-bias-xp05-ym10-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6689534129966657,
+      "condition2": 2.648046580075856,
+      "minDiattenuation": 0.975197155758566,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 10.224471162012657,
+      "photonInformationScore": 0.09780456946422185,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0031937491512533706,
+        0.0024175695045554335,
+        0.0016148648581348988
+      ],
+      "maximumEnergyResidual": 0.0037698282429619034
+    },
+    {
+      "label": "nv-bias-xp10-ym05",
+      "name": "rcwa-nv-bias-xp10-ym05-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6733052672865505,
+      "condition2": 2.664052005794163,
+      "minDiattenuation": 0.9742469340419717,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 10.383475093917822,
+      "photonInformationScore": 0.0963068713465452,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.003221079817952426,
+        0.00229305825036562,
+        0.0016508205641176817
+      ],
+      "maximumEnergyResidual": 0.004424071199842228
+    },
+    {
+      "label": "nv-bias-xp10-ym10",
+      "name": "rcwa-nv-bias-xp10-ym10-m13",
+      "halfOrder": 13,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6672694580009374,
+      "condition2": 2.7580898443063373,
+      "minDiattenuation": 0.9726997327369687,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 11.082869676150356,
+      "photonInformationScore": 0.0902293385396327,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0033265301086752293,
+        0.0024159756419233295,
+        0.001607366672881666
+      ],
+      "maximumEnergyResidual": 0.004322155923939253
+    }
+  ]
+}

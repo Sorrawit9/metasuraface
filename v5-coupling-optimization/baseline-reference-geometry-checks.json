@@ -1,0 +1,19 @@
+{
+  "pillars": 144,
+  "periodNm": 3600,
+  "heightNm": 600,
+  "minimumPolygonGapNm": 64.38399103573752,
+  "closestPair": [
+    72,
+    61
+  ],
+  "gdsDatabaseGridNm": 0.1,
+  "macroArray": [
+    276,
+    276
+  ],
+  "activeArraySideUm": 993.6,
+  "finiteApertureSimulated": false,
+  "gdsBoundaries": 144,
+  "collisionCheck": true
+}

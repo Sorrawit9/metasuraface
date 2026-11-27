@@ -1,0 +1,70 @@
+{
+  "status": "Full 144-pillar electromagnetic pilot with PML. Not yet mesh/PML converged; only Y input tested.",
+  "solverCase": "pml-full-y-rough",
+  "degreesOfFreedom": 925326,
+  "meshBoundsNm": {
+    "global": 220,
+    "tio2": 110
+  },
+  "inputStokes": [
+    1,
+    -1,
+    0,
+    0
+  ],
+  "outputMedium": "Semi-infinite silica; backside interface absent",
+  "geometry": "V3 geometry unchanged",
+  "localSelectedPower": 0.7738558626046014,
+  "fullPilotSelectedPower": 0.472085512908226,
+  "localZeroPower": 0.00010545573258534353,
+  "fullPilotZeroPower": 0.0011075077695919871,
+  "fullPilotModalTransmission": 0.7795533540751124,
+  "coarseDerivativeFlux": 0.9677205543579623,
+  "convention": "Physical diffraction labels use exp(-i k_transverse dot r) with time exp(+i omega t). Negative-kernel local Fourier labels have been reversed for matching.",
+  "comparison": [
+    {
+      "physicalOrder": [
+        -1,
+        0
+      ],
+      "localApproximationPower": 0.08341878477322122,
+      "fullQuadraticPilotPower": 0.05173961346055723,
+      "differencePercentagePoints": -3.167917131266399
+    },
+    {
+      "physicalOrder": [
+        0,
+        -1
+      ],
+      "localApproximationPower": 0.0812750988210896,
+      "fullQuadraticPilotPower": 0.053194425059870556,
+      "differencePercentagePoints": -2.8080673761219046
+    },
+    {
+      "physicalOrder": [
+        0,
+        1
+      ],
+      "localApproximationPower": 0.3047544733952817,
+      "fullQuadraticPilotPower": 0.19151339624932728,
+      "differencePercentagePoints": -11.324107714595444
+    },
+    {
+      "physicalOrder": [
+        1,
+        0
+      ],
+      "localApproximationPower": 0.30440750561500884,
+      "fullQuadraticPilotPower": 0.17563807813847088,
+      "differencePercentagePoints": -12.876942747653796
+    }
+  ],
+  "limitations": [
+    "One incident polarization, not a full-Stokes instrument characterization",
+    "No full-device mesh convergence or PML thickness/height convergence",
+    "Output modal electric-field powers assume negligible return from the PML",
+    "Coarse derivative-based flux is stored only as a diagnostic; it is not used for reported modal powers",
+    "Material n,k and backside coating remain idealized; no measured device result",
+    "The previous 77% local approximation is not a validated fabricated efficiency"
+  ]
+}

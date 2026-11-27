@@ -1,0 +1,37 @@
+{
+  "name": "rcwa-candidate-p280-m17",
+  "method": "Classical vector RCWA, exact rectangle Fourier coefficients, basic Laurent factorization; requires harmonic convergence",
+  "halfOrder": 17,
+  "harmonicCount": 1225,
+  "matrixSize": 2450,
+  "periodNm": 3360,
+  "inputOrder": [
+    "X",
+    "Y"
+  ],
+  "transmission": [
+    0.9127441260746616,
+    0.90007419556136248
+  ],
+  "reflection": [
+    0.087255873925336888,
+    0.099925804438634358
+  ],
+  "energyClosure": [
+    0.99999999999999845,
+    0.99999999999999689
+  ],
+  "selectedFour": [
+    0.54284855678449617,
+    0.52243723241228845
+  ],
+  "unpolarizedSelected": 0.53264289459839231,
+  "zero": [
+    0.018350681897164035,
+    0.019408333161527354
+  ],
+  "runtimeSeconds": 16.8576288,
+  "lateralConvention": "exp(-i G.r), positive Fourier coefficient kernel; time exp(+i omega t)",
+  "phaseReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "limitation": "Energy closure is an algebra/solver consistency test, not a harmonic-convergence or fabricated-device proof. D45/Cplus are not independently solved in this RCWA run."
+}

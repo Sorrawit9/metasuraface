@@ -1,0 +1,97 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 23:24:00 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgPatchIterative.class
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 11:24:08 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 2 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 604/613 725/735
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 2 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   1 % - Compile Equations: Wavelength Domain
+Memory: 772/774 780/784
+           Current Progress:   1 % - Creating visualization mesh
+Memory: 776/779 780/786
+Time: 2 s.
+Physical memory: 779 MB
+Virtual memory: 786 MB
+Ended at Nov 26, 2026, 11:24:10 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 11:24:10 PM.
+           Current Progress:   1 % - Dependent Variables 1
+Memory: 787/789 790/793
+Solution time: 0 s.
+Physical memory: 789 MB
+Virtual memory: 793 MB
+Ended at Nov 26, 2026, 11:24:10 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 11:24:10 PM.
+Orthonormal null-space function used.
+Linear solver
+Number of degrees of freedom solved for: 152204.
+-          Current Progress:  14 % - Assembling sparsity pattern
+Memory: 855/855 882/882
+--         Current Progress:  20 % - Assembling matrices
+Memory: 1001/1025 1021/1050
+---        Current Progress:  31 % - 
+Memory: 1021/1046 1044/1067
+Symmetric matrices found.
+Format not changed since Vanka uses nonsymmetric storage.
+Scales for dependent variables:
+Electric Field (comp1.E): 7.8e+06
+---        Current Progress:  31 % - Creating multigrid levels
+Memory: 1099/1203 1127/1234
+---        Current Progress:  31 % - Assembling prolongations
+Memory: 1204/1258 1259/1319
+------     Current Progress:  61 % - Matrix factorization
+Memory: 1235/1258 1291/1319
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol LinIt   LinErr   LinRes
+-------    Current Progress:  71 % - Solving linear system
+Memory: 1398/1408 1487/1532
+-------    Current Progress:  73 % - Solving linear system
+Memory: 1407/1408 1496/1532
+-------    Current Progress:  75 % - Solving linear system
+Memory: 1413/1413 1503/1532
+-------    Current Progress:  76 % - Solving linear system
+Memory: 1429/1429 1518/1532
+-------    Current Progress:  77 % - Solving linear system
+Memory: 1445/1445 1534/1536
+-------    Current Progress:  78 % - Solving linear system
+Memory: 1463/1463 1552/1552
+-------    Current Progress:  79 % - Solving linear system
+Memory: 1558/1629 1648/1719
+--------   Current Progress:  80 % - Solving linear system
+Memory: 1536/1629 1626/1719
+--------   Current Progress:  81 % - Solving linear system
+Memory: 1539/1629 1629/1719
+   1        0.93   1.0000000        0.93    1    1    1   500     0.37  0.00093
+---------- Current Progress: 100 % - 
+Memory: 944/1629 1000/1719
+Solution time: 88 s. (1 minute, 28 seconds)
+Physical memory: 1.63 GB
+Virtual memory: 1.72 GB
+Ended at Nov 26, 2026, 11:25:38 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+
+/******************/
+/*****Error********/
+/******************/
+Error running java class.
+The following feature has encountered a problem:
+ - Feature: Stationary Solver 1 (sol1/s1)
+Failed to find a solution.
+Divergence of the linear iterations.
+Returned solution is not converged.
+Not all parameter steps returned.
+The following feature has encountered a problem:
+ - Class: MpgPatchIterative
+Total time: 98 s.

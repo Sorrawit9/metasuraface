@@ -1,0 +1,37 @@
+{
+  "kind": "Four-pillar mixed-neighbor periodic benchmark. Not the full 144-pillar device.",
+  "originalSites": [
+    122,
+    123,
+    134,
+    135
+  ],
+  "input": "COMSOL default S polarization, global y up to sign",
+  "rigorousFEM": {
+    "Rtotal": 0.24758777253449774,
+    "Ttotal": 0.7524122368360574,
+    "energySum": 1.0000000093705552,
+    "zeroCoPower": 0.21312241350091915,
+    "zeroOrthPower": 0.00032317632959803376,
+    "zeroCoAmplitude": [
+      0.4529390551801162,
+      0.08926715965831353
+    ]
+  },
+  "localApproximation": {
+    "zeroCoAmplitude": [
+      0.044060037092071194,
+      0.030794283771974726
+    ],
+    "zeroCoPower": 0.0028895747815835954,
+    "zeroOrthPower": 0,
+    "zeroTotalPower": 0.0028895747815835954
+  },
+  "absoluteCoAmplitudeDifference": 0.4130388948356595,
+  "absoluteZeroTotalPowerDifference": 0.2105560150489336,
+  "limitations": [
+    "Artificial 2x2 repetition changes neighbors across patch edges",
+    "Zero-order comparison only; says nothing directly about the four full-device diffraction channels",
+    "A mesh convergence check of this mixed-neighbor benchmark is still required"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "auxiliary-grid",
+  "coarse": "rcwa-c5-bias-xp05-yp10-m33",
+  "fine": "rcwa-c25-bias-xp05-yp10-m33",
+  "interpretation": "Engineering numerical screening only; differences between refinements are not rigorous total-error bounds or astronomical calibration accuracy.",
+  "metrics": {
+    "selectedPowerDifferencePercentagePoints": 0.005625638527162469,
+    "maximumNormalizedAnalyzerComponentDifference": 0.0017196377537934682,
+    "conditionRelativeDifference": 0.00020926984543123694,
+    "worstShotNoiseVarianceRelativeDifference": 0.00023056957595379846,
+    "maximumStokesTransferMatrixElement": 0.0020730408128563083,
+    "maximumNormalizedStokesDifferenceOver307States": 0.0035398191939126633,
+    "maximumEnergyResidual": 0.0013101666291939207
+  },
+  "checks": {
+    "powerDriftWithin2PercentagePoints": true,
+    "normalizedAnalyzerComponentDriftWithinPoint02": true,
+    "conditionRelativeDriftWithin5percent": true,
+    "worstNoiseVarianceDriftWithin5percent": true,
+    "normalizedStokesTransferDifferenceWithinPoint05": true,
+    "energyResidualWithin2percent": true,
+    "frameSolverConverged": true,
+    "modalSolveBackwardError": true
+  },
+  "passed": true
+}

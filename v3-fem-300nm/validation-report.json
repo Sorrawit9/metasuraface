@@ -1,0 +1,60 @@
+{
+  "geometryChecks": {
+    "pillars": 144,
+    "array": [
+      276,
+      276
+    ],
+    "periodicNeighborMinGapNm": 64.38399103573752,
+    "gdsRecordsValid": true
+  },
+  "simulationChecks": {
+    "freshCases": 77,
+    "maxPowerConservationError": 3.984590435379687e-13,
+    "maxZeroOrderVsTotalPowerError": 8.877540128571226e-7,
+    "rotation": [
+      {
+        "angleDeg": 0,
+        "femTotalTransmission": 0.9923970477042349,
+        "localPredictionTotalTransmission": 0.992434272901636,
+        "absoluteTransmissionDifference": 0.000037225197401125065,
+        "absoluteCoPolarAmplitudeDifference": 0.0021835837528749583
+      },
+      {
+        "angleDeg": 22.5,
+        "femTotalTransmission": 0.990510462102031,
+        "localPredictionTotalTransmission": 0.9925583757096292,
+        "absoluteTransmissionDifference": 0.002047913607598262,
+        "absoluteCoPolarAmplitudeDifference": 0.01838558262791246
+      },
+      {
+        "angleDeg": 45,
+        "femTotalTransmission": 0.9915847445208544,
+        "localPredictionTotalTransmission": 0.9928579863918153,
+        "absoluteTransmissionDifference": 0.001273241870960895,
+        "absoluteCoPolarAmplitudeDifference": 0.003404249503122125
+      }
+    ]
+  },
+  "algebraChecks": {
+    "note": "Numerical self-consistency only; these errors are not device accuracy.",
+    "randomPureStates": 400,
+    "maxJonesVsStokesError": 2.220446049250313e-16,
+    "maxNominalInverseError": 6.661338147750939e-16
+  },
+  "interactionChecks": {
+    "widths": [
+      320,
+      736
+    ],
+    "all144SitesUpdated": true,
+    "renderedBrowserInspection": false
+  },
+  "notValidated": [
+    "Full-supercell electromagnetic coupling",
+    "Orientation response of every selected shape",
+    "Finite aperture and backside air interface",
+    "Material uncertainty and manufacturing tolerances",
+    "Measured instrument calibration and astronomical accuracy"
+  ]
+}

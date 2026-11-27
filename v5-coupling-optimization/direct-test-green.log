@@ -1,0 +1,16 @@
+RCWA_EIG_START M=3 size=98 elapsed=0.3s
+RCWA_DONE M=3 elapsed=0.3s T=[0.979722 1.007028] R=[0.006077 0.007477] selected=[0.000000 0.000000]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.979722 1.007028] R=[0.006077 0.007477] selected=[0.000000 0.000000]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.976948 0.914817] R=[0.023052 0.085183] selected=[0.187609 0.356642]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.976948 0.914817] R=[0.023052 0.085183] selected=[0.187609 0.356642]
+PASS_DIRECT_BOUNDARY: four RHS complex fields match original S-matrix for rotated unitcell and mixed nine-pillar grating
+RCWA_EIG_START M=0 size=2 elapsed=0.0s
+RCWA_DONE M=0 elapsed=0.0s T=[0.964514 0.964514] R=[0.035486 0.035486] selected=[0.000000 0.000000]
+RCWA_EIG_START M=0 size=2 elapsed=0.0s
+RCWA_DONE M=0 elapsed=0.0s T=[0.964514 0.964514] R=[0.035486 0.035486] selected=[0.000000 0.000000]
+RCWA_EIG_START M=0 size=2 elapsed=0.0s
+RCWA_DONE M=0 elapsed=0.0s T=[0.622631 0.622631] R=[0.377369 0.377369] selected=[0.000000 0.000000]
+PASS_RCWA_PLANAR_REFERENCES: air, silica, TiO2 slabs; complex phase and energy

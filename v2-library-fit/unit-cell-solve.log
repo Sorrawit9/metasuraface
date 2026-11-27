@@ -1,0 +1,134 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 21:06:30 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgUnitCell.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 395/395 432/432
+           Current Progress:   0 % - Block
+Memory: 439/442 457/460
+           Current Progress:   8 % - Block 2
+Memory: 444/444 460/463
+-          Current Progress:  15 % - Block 3
+--         Current Progress:  23 % - Form Union
+Memory: 445/445 460/463
+--         Current Progress:  23 % - Performing Boolean operation
+Memory: 448/448 460/463
+---------- Current Progress: 100 % - Updating selections
+Memory: 448/448 461/463
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 449/449 459/463
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 575/581 586/593
+           Current Progress:   0 % - Free tetrahedral
+Memory: 578/581 588/593
+Number of vertex elements: 20
+Number of edge elements: 248
+Number of boundary elements: 2072
+Number of elements: 14547
+Minimum element quality: 0.1974
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 591/591 597/597
+           Current Progress:   2 % - Generating equations
+Memory: 643/649 649/655
+           Current Progress:   3 % - Generating equations
+Memory: 759/766 763/770
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 9:06:37 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   4 % - Compile Equations: Wavelength Domain
+Memory: 824/827 1023/1027
+Time: 1 s.
+Physical memory: 954 MB
+Virtual memory: 1027 MB
+Ended at Nov 26, 2026, 9:06:38 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 9:06:38 PM.
+           Current Progress:   4 % - Dependent Variables 1
+Memory: 964/968 1028/1033
+Solution time: 0 s.
+Physical memory: 968 MB
+Virtual memory: 1033 MB
+Ended at Nov 26, 2026, 9:06:38 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 9:06:38 PM.
+Parametric solver
+Linear solver
+Number of degrees of freedom solved for: 95424.
+    
+Parameter lambda0 = 4.602e-07.
+-          Current Progress:  12 % - Assembling sparsity pattern
+Memory: 1058/1060 1095/1101
+-          Current Progress:  19 % - Assembling matrices
+Memory: 1170/1170 1209/1209
+Nonsymmetric matrix found.
+Scales for dependent variables:
+Electric Field (comp1.E): 6.9e+04
+S-Parameter (comp1.Sparam1): 0.0026
+S-Parameter (comp1.Sparam10): 0.25
+S-Parameter (comp1.Sparam11): 0.22
+S-Parameter (comp1.Sparam12): 0.25
+S-Parameter (comp1.Sparam2): 0.0026
+S-Parameter (comp1.Sparam3): 1
+S-Parameter (comp1.Sparam4): 0.22
+S-Parameter (comp1.Sparam5): 0.25
+S-Parameter (comp1.Sparam6): 0.22
+S-Parameter (comp1.Sparam7): 0.25
+S-Parameter (comp1.Sparam8): 1
+S-Parameter (comp1.Sparam9): 0.22
+Explicit-Orthonormal null-space function used.
+-          Current Progress:  19 % - Matrix factorization
+Memory: 1410/1410 1466/1466
+--         Current Progress:  22 % - Matrix factorization
+Memory: 1587/1587 2937/2937
+--         Current Progress:  28 % - Matrix factorization
+Memory: 2076/2076 2941/2941
+---        Current Progress:  33 % - Matrix factorization
+Memory: 2476/2476 2947/2947
+---        Current Progress:  39 % - Matrix factorization
+Memory: 2643/2978 3217/3379
+----       Current Progress:  42 % - Matrix factorization
+Memory: 2708/2978 3171/3379
+----       Current Progress:  45 % - Matrix factorization
+Memory: 2701/2978 3034/3379
+----       Current Progress:  47 % - Matrix factorization
+Memory: 2792/2978 2999/3379
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+   1           1   1.0000000           1    1    1    1  4.7e-13  2.3e-12
+    
+Parameter lambda0 = 4.607e-07.
+-----      Current Progress:  59 % - Assembling sparsity pattern
+Memory: 2552/2978 2740/3379
+------     Current Progress:  67 % - Constraint handling
+Memory: 2722/2978 2968/3379
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 1719/2978 3022/3379
+-------    Current Progress:  75 % - Matrix factorization
+Memory: 2175/2978 3022/3379
+--------   Current Progress:  81 % - Matrix factorization
+Memory: 2602/2978 3022/3379
+--------   Current Progress:  86 % - Matrix factorization
+Memory: 2696/2978 3276/3453
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 2764/2978 3230/3453
+---------  Current Progress:  93 % - Matrix factorization
+Memory: 2741/2978 3080/3453
+---------  Current Progress:  94 % - Matrix factorization
+Memory: 2845/2978 3058/3453
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+   1           1   1.0000000           1    2    2    2  2.6e-12  1.1e-11
+---------- Current Progress: 100 % - 
+Memory: 1332/2978 1438/3453
+Solution time: 6 s.
+Physical memory: 2.98 GB
+Virtual memory: 3.45 GB
+Ended at Nov 26, 2026, 9:06:45 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+Class run time: 15 s.
+Total time: 15 s.

@@ -1,0 +1,96 @@
+{
+  "name": "baseline-rough",
+  "heightsNm": [
+    750,
+    800,
+    850,
+    900,
+    950,
+    1000,
+    1050
+  ],
+  "method": "Complex two-direction least squares of zero-order E averaged on seven homogeneous-air planes. A free fitted k diagnoses FEM dispersion; it is not used to alter the physical wavelength.",
+  "limitations": "This is a diagnostic/calibration estimate with finite-element interpolation and dispersion uncertainty. It does not by itself establish power conservation or remove PML error.",
+  "solutions": [
+    {
+      "solution": 0,
+      "physicalWavenumberFit": [
+        {
+          "down": [
+            -0.0006738377554472648,
+            -0.0007094494473108035
+          ],
+          "up": [
+            0.0003765536163036047,
+            0.0015647751582440756
+          ],
+          "rmsError": 0.00011893560676485942,
+          "relativeRmsError": 0.0603769845315797
+        },
+        {
+          "down": [
+            -0.6609397826852316,
+            -0.6454165353692186
+          ],
+          "up": [
+            -0.03521453448872378,
+            -0.013301373857463623
+          ],
+          "rmsError": 0.013382162589609153,
+          "relativeRmsError": 0.014605517817193468
+        }
+      ],
+      "freeWavenumberFit": {
+        "kRelativeToPhysical": 0.992975,
+        "components": [
+          {
+            "down": [
+              -0.0006116444207318865,
+              -0.0007636455499657153
+            ],
+            "up": [
+              0.0005086109728546332,
+              0.0015271528557294727
+            ],
+            "rmsError": 0.00011441532027514906,
+            "relativeRmsError": 0.058082286796467215
+          },
+          {
+            "down": [
+              -0.6030703190374485,
+              -0.700152884347143
+            ],
+            "up": [
+              -0.037095646459584006,
+              -0.010347922095803477
+            ],
+            "rmsError": 0.009877738044419123,
+            "relativeRmsError": 0.010780729798736281
+          }
+        ]
+      },
+      "incidentPowerEstimate": 0.853908828426977,
+      "normalReflectionPowerEstimate": 0.001485757358921736,
+      "incidentJones": [
+        [
+          -0.0006116444207318865,
+          -0.0007636455499657153
+        ],
+        [
+          -0.6030703190374485,
+          -0.700152884347143
+        ]
+      ],
+      "reflectedJones": [
+        [
+          0.0005086109728546332,
+          0.0015271528557294727
+        ],
+        [
+          -0.037095646459584006,
+          -0.010347922095803477
+        ]
+      ]
+    }
+  ]
+}

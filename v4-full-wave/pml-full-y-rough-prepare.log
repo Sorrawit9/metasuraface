@@ -1,0 +1,501 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 23:32:43 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgPml.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 420/439 441/457
+           Current Progress:   0 % - Block
+Memory: 449/456 465/472
+           Current Progress:   0 % - Block 1
+Memory: 457/457 470/472
+           Current Progress:   0 % - Block 2
+Memory: 457/457 471/472
+           Current Progress:   0 % - Block 3
+           Current Progress:   0 % - Block 4
+           Current Progress:   0 % - Block 5
+           Current Progress:   0 % - Block 1a
+           Current Progress:   0 % - Rotate 1
+           Current Progress:   1 % - Block 2a
+Memory: 458/458 472/472
+           Current Progress:   1 % - Rotate 2
+Memory: 459/459 473/473
+           Current Progress:   2 % - Block 3a
+Memory: 460/460 473/473
+           Current Progress:   2 % - Rotate 3
+           Current Progress:   2 % - Block 4a
+Memory: 461/461 474/474
+           Current Progress:   3 % - Rotate 4
+Memory: 462/462 475/475
+           Current Progress:   3 % - Block 5a
+Memory: 462/462 476/476
+           Current Progress:   3 % - Rotate 5
+           Current Progress:   4 % - Block 6
+Memory: 467/467 481/481
+           Current Progress:   4 % - Rotate 6
+Memory: 470/471 483/484
+           Current Progress:   5 % - Block 7
+Memory: 472/472 486/486
+           Current Progress:   5 % - Rotate 7
+Memory: 478/481 493/496
+           Current Progress:   5 % - Block 8
+Memory: 483/483 498/498
+           Current Progress:   5 % - Rotate 8
+           Current Progress:   6 % - Block 9
+Memory: 484/484 497/498
+           Current Progress:   6 % - Rotate 9
+Memory: 486/486 500/500
+           Current Progress:   7 % - Block 10
+Memory: 489/489 503/503
+           Current Progress:   7 % - Rotate 10
+Memory: 491/495 506/509
+           Current Progress:   7 % - Block 11
+Memory: 494/496 509/510
+           Current Progress:   7 % - Rotate 11
+Memory: 493/496 509/510
+           Current Progress:   8 % - Block 12
+Memory: 496/496 510/510
+           Current Progress:   8 % - Rotate 12
+Memory: 501/501 515/515
+           Current Progress:   9 % - Block 13
+Memory: 496/502 510/516
+           Current Progress:   9 % - Rotate 13
+Memory: 495/502 509/516
+           Current Progress:   9 % - Block 14
+Memory: 498/502 512/516
+           Current Progress:   9 % - Rotate 14
+Memory: 500/502 514/516
+-          Current Progress:  10 % - Block 15
+Memory: 493/502 506/516
+-          Current Progress:  10 % - Rotate 15
+Memory: 492/502 506/516
+-          Current Progress:  11 % - Block 16
+Memory: 489/502 502/516
+-          Current Progress:  11 % - Rotate 16
+Memory: 491/502 504/516
+-          Current Progress:  11 % - Block 17
+-          Current Progress:  11 % - Rotate 17
+Memory: 492/502 505/516
+-          Current Progress:  12 % - Block 18
+-          Current Progress:  12 % - Rotate 18
+-          Current Progress:  13 % - Block 19
+Memory: 482/502 494/516
+-          Current Progress:  13 % - Rotate 19
+Memory: 482/502 495/516
+-          Current Progress:  13 % - Block 20
+-          Current Progress:  14 % - Rotate 20
+-          Current Progress:  14 % - Block 21
+-          Current Progress:  14 % - Rotate 21
+-          Current Progress:  15 % - Block 22
+-          Current Progress:  15 % - Rotate 22
+-          Current Progress:  16 % - Block 23
+Memory: 483/502 496/516
+-          Current Progress:  16 % - Rotate 23
+-          Current Progress:  16 % - Block 24
+-          Current Progress:  16 % - Rotate 24
+-          Current Progress:  17 % - Block 25
+-          Current Progress:  17 % - Rotate 25
+-          Current Progress:  18 % - Block 26
+-          Current Progress:  18 % - Rotate 26
+-          Current Progress:  18 % - Block 27
+-          Current Progress:  18 % - Rotate 27
+-          Current Progress:  19 % - Block 28
+Memory: 484/502 497/516
+-          Current Progress:  19 % - Rotate 28
+Memory: 485/502 497/516
+--         Current Progress:  20 % - Block 29
+Memory: 486/502 499/516
+--         Current Progress:  20 % - Rotate 29
+Memory: 487/502 499/516
+--         Current Progress:  20 % - Block 30
+Memory: 488/502 501/516
+--         Current Progress:  20 % - Rotate 30
+--         Current Progress:  21 % - Block 31
+Memory: 493/502 506/516
+--         Current Progress:  21 % - Rotate 31
+Memory: 491/502 505/516
+--         Current Progress:  22 % - Block 32
+Memory: 493/502 507/516
+--         Current Progress:  22 % - Rotate 32
+Memory: 494/502 511/516
+--         Current Progress:  22 % - Block 33
+--         Current Progress:  22 % - Rotate 33
+Memory: 494/502 512/516
+--         Current Progress:  23 % - Block 34
+--         Current Progress:  23 % - Rotate 34
+--         Current Progress:  24 % - Block 35
+Memory: 492/502 509/516
+--         Current Progress:  24 % - Rotate 35
+--         Current Progress:  24 % - Block 36
+--         Current Progress:  24 % - Rotate 36
+--         Current Progress:  25 % - Block 37
+Memory: 493/502 509/516
+--         Current Progress:  25 % - Rotate 37
+Memory: 493/502 510/516
+--         Current Progress:  26 % - Block 38
+--         Current Progress:  26 % - Rotate 38
+--         Current Progress:  26 % - Block 39
+Memory: 477/502 493/516
+--         Current Progress:  27 % - Rotate 39
+Memory: 450/502 469/516
+--         Current Progress:  27 % - Block 40
+--         Current Progress:  27 % - Rotate 40
+--         Current Progress:  28 % - Block 41
+--         Current Progress:  28 % - Rotate 41
+Memory: 450/502 470/516
+--         Current Progress:  29 % - Block 42
+--         Current Progress:  29 % - Rotate 42
+--         Current Progress:  29 % - Block 43
+Memory: 452/502 472/516
+--         Current Progress:  29 % - Rotate 43
+---        Current Progress:  30 % - Block 44
+---        Current Progress:  30 % - Rotate 44
+---        Current Progress:  31 % - Block 45
+---        Current Progress:  31 % - Rotate 45
+---        Current Progress:  31 % - Block 46
+---        Current Progress:  31 % - Rotate 46
+Memory: 454/502 473/516
+---        Current Progress:  32 % - Block 47
+---        Current Progress:  32 % - Rotate 47
+---        Current Progress:  33 % - Block 48
+Memory: 455/502 473/516
+---        Current Progress:  33 % - Rotate 48
+---        Current Progress:  33 % - Block 49
+---        Current Progress:  33 % - Rotate 49
+Memory: 455/502 474/516
+---        Current Progress:  34 % - Block 50
+---        Current Progress:  34 % - Rotate 50
+---        Current Progress:  35 % - Block 51
+---        Current Progress:  35 % - Rotate 51
+---        Current Progress:  35 % - Block 52
+---        Current Progress:  35 % - Rotate 52
+---        Current Progress:  36 % - Block 53
+Memory: 456/502 474/516
+---        Current Progress:  36 % - Rotate 53
+---        Current Progress:  37 % - Block 54
+Memory: 459/502 477/516
+---        Current Progress:  37 % - Rotate 54
+Memory: 460/502 479/516
+---        Current Progress:  37 % - Block 55
+Memory: 461/502 480/516
+---        Current Progress:  38 % - Rotate 55
+---        Current Progress:  38 % - Block 56
+---        Current Progress:  38 % - Rotate 56
+---        Current Progress:  39 % - Block 57
+---        Current Progress:  39 % - Rotate 57
+----       Current Progress:  40 % - Block 58
+Memory: 462/502 480/516
+----       Current Progress:  40 % - Rotate 58
+----       Current Progress:  40 % - Block 59
+----       Current Progress:  40 % - Rotate 59
+----       Current Progress:  41 % - Block 60
+----       Current Progress:  41 % - Rotate 60
+----       Current Progress:  42 % - Block 61
+----       Current Progress:  42 % - Rotate 61
+----       Current Progress:  42 % - Block 62
+----       Current Progress:  42 % - Rotate 62
+----       Current Progress:  43 % - Block 63
+Memory: 464/502 482/516
+----       Current Progress:  43 % - Rotate 63
+Memory: 464/502 483/516
+----       Current Progress:  44 % - Block 64
+----       Current Progress:  44 % - Rotate 64
+----       Current Progress:  44 % - Block 65
+Memory: 465/502 483/516
+----       Current Progress:  44 % - Rotate 65
+----       Current Progress:  45 % - Block 66
+----       Current Progress:  45 % - Rotate 66
+----       Current Progress:  46 % - Block 67
+----       Current Progress:  46 % - Rotate 67
+----       Current Progress:  46 % - Block 68
+----       Current Progress:  46 % - Rotate 68
+----       Current Progress:  47 % - Block 69
+----       Current Progress:  47 % - Rotate 69
+----       Current Progress:  48 % - Block 70
+----       Current Progress:  48 % - Rotate 70
+Memory: 466/502 484/516
+----       Current Progress:  48 % - Block 71
+Memory: 468/502 487/516
+----       Current Progress:  49 % - Rotate 71
+Memory: 469/502 487/516
+----       Current Progress:  49 % - Block 72
+Memory: 469/502 488/516
+----       Current Progress:  49 % - Rotate 72
+Memory: 470/502 488/516
+-----      Current Progress:  50 % - Block 73
+-----      Current Progress:  50 % - Rotate 73
+-----      Current Progress:  51 % - Block 74
+-----      Current Progress:  51 % - Rotate 74
+-----      Current Progress:  51 % - Block 75
+-----      Current Progress:  51 % - Rotate 75
+-----      Current Progress:  52 % - Block 76
+-----      Current Progress:  52 % - Rotate 76
+-----      Current Progress:  53 % - Block 77
+-----      Current Progress:  53 % - Rotate 77
+-----      Current Progress:  53 % - Block 78
+-----      Current Progress:  53 % - Rotate 78
+-----      Current Progress:  54 % - Block 79
+-----      Current Progress:  54 % - Rotate 79
+-----      Current Progress:  55 % - Block 80
+-----      Current Progress:  55 % - Rotate 80
+-----      Current Progress:  55 % - Block 81
+-----      Current Progress:  55 % - Rotate 81
+-----      Current Progress:  56 % - Block 82
+-----      Current Progress:  56 % - Rotate 82
+-----      Current Progress:  57 % - Block 83
+-----      Current Progress:  57 % - Rotate 83
+-----      Current Progress:  57 % - Block 84
+-----      Current Progress:  57 % - Rotate 84
+-----      Current Progress:  58 % - Block 85
+-----      Current Progress:  58 % - Rotate 85
+-----      Current Progress:  59 % - Block 86
+Memory: 471/502 488/516
+-----      Current Progress:  59 % - Rotate 86
+-----      Current Progress:  59 % - Block 87
+------     Current Progress:  60 % - Rotate 87
+------     Current Progress:  60 % - Block 88
+------     Current Progress:  60 % - Rotate 88
+------     Current Progress:  61 % - Block 89
+------     Current Progress:  61 % - Rotate 89
+------     Current Progress:  62 % - Block 90
+------     Current Progress:  62 % - Rotate 90
+------     Current Progress:  62 % - Block 91
+------     Current Progress:  62 % - Rotate 91
+------     Current Progress:  63 % - Block 92
+------     Current Progress:  63 % - Rotate 92
+------     Current Progress:  64 % - Block 93
+------     Current Progress:  64 % - Rotate 93
+------     Current Progress:  64 % - Block 94
+------     Current Progress:  64 % - Rotate 94
+------     Current Progress:  65 % - Block 95
+Memory: 471/502 489/516
+------     Current Progress:  65 % - Rotate 95
+------     Current Progress:  66 % - Block 96
+------     Current Progress:  66 % - Rotate 96
+------     Current Progress:  66 % - Block 97
+------     Current Progress:  66 % - Rotate 97
+------     Current Progress:  67 % - Block 98
+------     Current Progress:  67 % - Rotate 98
+------     Current Progress:  68 % - Block 99
+Memory: 472/502 489/516
+------     Current Progress:  68 % - Rotate 99
+Memory: 473/502 490/516
+------     Current Progress:  68 % - Block 100
+------     Current Progress:  68 % - Rotate 100
+------     Current Progress:  69 % - Block 101
+------     Current Progress:  69 % - Rotate 101
+-------    Current Progress:  70 % - Block 102
+-------    Current Progress:  70 % - Rotate 102
+-------    Current Progress:  70 % - Block 103
+-------    Current Progress:  71 % - Rotate 103
+-------    Current Progress:  71 % - Block 104
+-------    Current Progress:  71 % - Rotate 104
+-------    Current Progress:  72 % - Block 105
+-------    Current Progress:  72 % - Rotate 105
+-------    Current Progress:  73 % - Block 106
+Memory: 474/502 490/516
+-------    Current Progress:  73 % - Rotate 106
+-------    Current Progress:  73 % - Block 107
+-------    Current Progress:  73 % - Rotate 107
+-------    Current Progress:  74 % - Block 108
+-------    Current Progress:  74 % - Rotate 108
+-------    Current Progress:  75 % - Block 109
+-------    Current Progress:  75 % - Rotate 109
+Memory: 475/502 491/516
+-------    Current Progress:  75 % - Block 110
+-------    Current Progress:  75 % - Rotate 110
+-------    Current Progress:  76 % - Block 111
+-------    Current Progress:  76 % - Rotate 111
+-------    Current Progress:  77 % - Block 112
+-------    Current Progress:  77 % - Rotate 112
+-------    Current Progress:  77 % - Block 113
+Memory: 476/502 492/516
+-------    Current Progress:  77 % - Rotate 113
+Memory: 476/502 493/516
+-------    Current Progress:  78 % - Block 114
+-------    Current Progress:  78 % - Rotate 114
+-------    Current Progress:  79 % - Block 115
+-------    Current Progress:  79 % - Rotate 115
+Memory: 477/502 493/516
+-------    Current Progress:  79 % - Block 116
+-------    Current Progress:  79 % - Rotate 116
+--------   Current Progress:  80 % - Block 117
+--------   Current Progress:  80 % - Rotate 117
+Memory: 477/502 494/516
+--------   Current Progress:  81 % - Block 118
+Memory: 479/502 495/516
+--------   Current Progress:  81 % - Rotate 118
+--------   Current Progress:  81 % - Block 119
+--------   Current Progress:  82 % - Rotate 119
+--------   Current Progress:  82 % - Block 120
+Memory: 480/502 496/516
+--------   Current Progress:  82 % - Rotate 120
+--------   Current Progress:  83 % - Block 121
+Memory: 481/502 497/516
+--------   Current Progress:  83 % - Rotate 121
+--------   Current Progress:  84 % - Block 122
+Memory: 484/502 499/516
+--------   Current Progress:  84 % - Rotate 122
+Memory: 483/502 498/516
+--------   Current Progress:  84 % - Block 123
+--------   Current Progress:  84 % - Rotate 123
+--------   Current Progress:  85 % - Block 124
+Memory: 484/502 499/516
+--------   Current Progress:  85 % - Rotate 124
+Memory: 485/502 499/516
+--------   Current Progress:  86 % - Block 125
+--------   Current Progress:  86 % - Rotate 125
+Memory: 486/502 500/516
+--------   Current Progress:  86 % - Block 126
+Memory: 490/502 504/516
+--------   Current Progress:  86 % - Rotate 126
+Memory: 492/502 506/516
+--------   Current Progress:  87 % - Block 127
+Memory: 493/502 507/516
+--------   Current Progress:  87 % - Rotate 127
+Memory: 494/502 508/516
+--------   Current Progress:  88 % - Block 128
+Memory: 494/502 509/516
+--------   Current Progress:  88 % - Rotate 128
+--------   Current Progress:  88 % - Block 129
+Memory: 495/502 509/516
+--------   Current Progress:  88 % - Rotate 129
+Memory: 496/502 510/516
+--------   Current Progress:  89 % - Block 130
+Memory: 496/502 511/516
+--------   Current Progress:  89 % - Rotate 130
+Memory: 497/502 511/516
+---------  Current Progress:  90 % - Block 131
+Memory: 504/504 519/519
+---------  Current Progress:  90 % - Rotate 131
+Memory: 510/510 524/524
+---------  Current Progress:  90 % - Block 132
+Memory: 504/510 519/524
+---------  Current Progress:  90 % - Rotate 132
+---------  Current Progress:  91 % - Block 133
+---------  Current Progress:  91 % - Rotate 133
+Memory: 505/510 519/524
+---------  Current Progress:  92 % - Block 134
+---------  Current Progress:  92 % - Rotate 134
+Memory: 508/510 523/524
+---------  Current Progress:  92 % - Block 135
+---------  Current Progress:  93 % - Rotate 135
+---------  Current Progress:  93 % - Block 136
+---------  Current Progress:  93 % - Rotate 136
+---------  Current Progress:  94 % - Block 137
+---------  Current Progress:  94 % - Rotate 137
+---------  Current Progress:  95 % - Block 138
+---------  Current Progress:  95 % - Rotate 138
+---------  Current Progress:  95 % - Block 139
+---------  Current Progress:  95 % - Rotate 139
+---------  Current Progress:  96 % - Block 140
+---------  Current Progress:  96 % - Rotate 140
+Memory: 509/510 523/524
+---------  Current Progress:  97 % - Block 141
+---------  Current Progress:  97 % - Rotate 141
+---------  Current Progress:  97 % - Block 142
+---------  Current Progress:  97 % - Rotate 142
+---------  Current Progress:  98 % - Block 143
+---------  Current Progress:  98 % - Rotate 143
+---------  Current Progress:  99 % - Block 144
+---------  Current Progress:  99 % - Rotate 144
+---------  Current Progress:  99 % - Form Union
+---------  Current Progress:  99 % - Performing Boolean operation
+Memory: 516/516 530/530
+---------- Current Progress: 100 % - Updating selections
+Memory: 515/517 527/530
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 527/527 535/535
+           Current Progress:   0 % - Free Triangular
+Memory: 582/637 600/643
+Number of vertex elements: 21
+Number of edge elements: 292
+Number of boundary elements: 1372
+--         Current Progress:  24 % - Creating boundary mesh
+Memory: 591/637 604/643
+--         Current Progress:  24 % - Copy Face
+Number of vertex elements: 28
+Number of edge elements: 429
+Number of boundary elements: 2058
+Number of elements: 0
+---        Current Progress:  38 % - Copying mesh
+Memory: 593/637 608/643
+---        Current Progress:  38 % - Copy Face 2
+Number of vertex elements: 28
+Number of edge elements: 548
+Number of boundary elements: 2744
+Number of elements: 0
+-----      Current Progress:  52 % - Copying mesh
+Memory: 594/637 608/643
+-----      Current Progress:  52 % - Free Tetrahedral
+Number of vertex elements: 1180
+-----      Current Progress:  53 % - Creating boundary mesh
+Memory: 618/637 636/643
+-----      Current Progress:  55 % - Analyzing domains
+Memory: 643/643 673/673
+-----      Current Progress:  57 % - Adjusting boundary mesh
+Memory: 658/658 675/675
+------     Current Progress:  62 % - Creating boundary mesh
+Memory: 661/668 675/686
+------     Current Progress:  65 % - Creating boundary mesh
+Memory: 663/668 675/686
+Number of edge elements: 5751
+Number of boundary elements: 26850
+------     Current Progress:  69 % - Creating initial tetrahedra
+Memory: 666/668 681/686
+------     Current Progress:  69 % - Respecting boundaries
+Memory: 679/679 693/693
+------     Current Progress:  69 % - Inserting interior points
+Memory: 670/687 700/700
+-------    Current Progress:  70 % - Inserting interior points
+Memory: 671/687 700/700
+-------    Current Progress:  70 % - Improving element quality
+Memory: 672/687 687/700
+Number of elements: 144405
+Minimum element quality: 0.04401
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 675/687 685/700
+----       Current Progress:  47 % - Generating equations
+Memory: 719/719 728/729
+------     Current Progress:  60 % - Generating equations
+Memory: 741/744 751/754
+------     Current Progress:  66 % - Generating equations
+Memory: 818/818 957/961
+---        Current Progress:  39 % - Generating equations
+Memory: 912/912 960/965
+-------    Current Progress:  72 % - Generating equations
+Memory: 948/953 960/966
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 11:33:39 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 969/974 979/984
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   6 % - Compile Equations: Wavelength Domain
+Memory: 939/988 953/996
+---        Current Progress:  38 % - Compile Equations: Wavelength Domain
+Memory: 946/988 958/996
+-----      Current Progress:  50 % - Compile Equations: Wavelength Domain
+Memory: 1019/1076 1032/1096
+Time: 5 s.
+Physical memory: 1.08 GB
+Virtual memory: 1.1 GB
+Ended at Nov 26, 2026, 11:33:44 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 11:33:44 PM.
+-----      Current Progress:  50 % - Dependent Variables 1
+Memory: 1171/1174 1213/1224
+Solution time: 0 s.
+Physical memory: 1.17 GB
+Virtual memory: 1.22 GB
+Ended at Nov 26, 2026, 11:33:44 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+Class run time: 61 s.
+Total time: 61 s.

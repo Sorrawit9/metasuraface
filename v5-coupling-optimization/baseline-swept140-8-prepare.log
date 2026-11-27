@@ -1,0 +1,106 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:36:23 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgSweptPml.class
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 701/701 750/847
+           Current Progress:   0 % - Free Triangular
+Memory: 716/716 752/847
+Number of vertex elements: 15
+Number of edge elements: 314
+Number of boundary elements: 2260
+-          Current Progress:  14 % - Creating boundary mesh
+Memory: 722/722 752/847
+-          Current Progress:  14 % - Copy Face
+Memory: 723/723 752/847
+Number of vertex elements: 20
+Number of edge elements: 462
+Number of boundary elements: 3390
+Number of elements: 0
+--         Current Progress:  23 % - Copying mesh
+Memory: 724/724 752/847
+--         Current Progress:  23 % - Copy Face 2
+Memory: 725/725 752/847
+Number of vertex elements: 20
+Number of edge elements: 592
+Number of boundary elements: 4520
+Number of elements: 0
+---        Current Progress:  31 % - Copying mesh
+---        Current Progress:  31 % - Free Tetrahedral
+Memory: 726/726 752/847
+Number of vertex elements: 1172
+---        Current Progress:  33 % - Analyzing domains
+Memory: 786/786 815/847
+---        Current Progress:  34 % - Adjusting boundary mesh
+Memory: 832/832 854/854
+---        Current Progress:  37 % - Creating boundary mesh
+Memory: 838/841 872/872
+---        Current Progress:  38 % - Creating boundary mesh
+Memory: 839/841 872/872
+Number of edge elements: 8552
+Number of boundary elements: 49398
+----       Current Progress:  41 % - Creating initial tetrahedra
+Memory: 817/841 847/872
+----       Current Progress:  42 % - Respecting boundaries
+Memory: 842/842 876/876
+----       Current Progress:  42 % - Inserting interior points
+Memory: 847/857 905/907
+----       Current Progress:  42 % - Improving element quality
+Memory: 849/857 885/907
+Number of elements: 359524
+------     Current Progress:  60 % - Finalizing mesh
+Memory: 829/857 861/907
+Minimum element quality: 0.05622
+------     Current Progress:  60 % - Swept
+Memory: 837/857 868/907
+Number of vertex elements: 1176
+Number of edge elements: 8688
+Number of boundary elements: 51838
+Number of elements: 372388
+Minimum element quality: 0.05622
+--------   Current Progress:  80 % - Finalizing mesh
+Memory: 861/861 891/907
+--------   Current Progress:  80 % - Swept 2
+Memory: 862/862 891/907
+Number of vertex elements: 1180
+Number of edge elements: 8824
+Number of boundary elements: 54278
+Number of elements: 385252
+Minimum element quality: 0.05622
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 892/900 922/931
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 27, 2026, 11:36:36 AM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 2 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 919/929 942/950
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 2 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+---        Current Progress:  38 % - Compile Equations: Wavelength Domain
+Memory: 1010/1013 1038/1042
+-----      Current Progress:  50 % - Compile Equations: Wavelength Domain
+Memory: 1111/1284 1130/1318
+Time: 3 s.
+Physical memory: 1.28 GB
+Virtual memory: 1.32 GB
+Ended at Nov 27, 2026, 11:36:40 AM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 27, 2026, 11:36:40 AM.
+-----      Current Progress:  50 % - Dependent Variables 1
+Memory: 1343/1353 1380/1391
+Solution time: 0 s.
+Physical memory: 1.35 GB
+Virtual memory: 1.39 GB
+Ended at Nov 27, 2026, 11:36:40 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+Class run time: 17 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgSweptPml_Swept.mph
+Save time: 1 s.
+Total time: 17 s.

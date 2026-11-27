@@ -1,0 +1,289 @@
+{
+  "Target": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865",
+  "Reason": "Regenerable LU scratch from stopped Nov26 pml-full-y-coarse run; no solution was completed",
+  "Files": [
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:51:16.4350039+07:00",
+      "LastWriteTime": "2026-11-26T22:51:16.4350039+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L110.lnz",
+      "Length": 2147483584,
+      "CreationTime": "2026-11-26T22:52:42.1608685+07:00",
+      "LastWriteTime": "2026-11-26T22:56:01.9385276+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L111.lnz",
+      "Length": 2147483584,
+      "CreationTime": "2026-11-26T22:52:42.1608685+07:00",
+      "LastWriteTime": "2026-11-26T22:56:00.805371+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L112.lnz",
+      "Length": 2147483584,
+      "CreationTime": "2026-11-26T22:52:42.1608685+07:00",
+      "LastWriteTime": "2026-11-26T22:56:18.7379767+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L113.lnz",
+      "Length": 2147483456,
+      "CreationTime": "2026-11-26T22:52:42.1618682+07:00",
+      "LastWriteTime": "2026-11-26T22:56:37.092478+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L114.lnz",
+      "Length": 2147482880,
+      "CreationTime": "2026-11-26T22:52:42.1618682+07:00",
+      "LastWriteTime": "2026-11-26T22:56:54.1659115+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L115.lnz",
+      "Length": 2146505344,
+      "CreationTime": "2026-11-26T22:52:42.1623714+07:00",
+      "LastWriteTime": "2026-11-26T22:57:55.3673255+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L116.lnz",
+      "Length": 2144851200,
+      "CreationTime": "2026-11-26T22:52:42.1623714+07:00",
+      "LastWriteTime": "2026-11-26T22:58:17.7799519+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L117.lnz",
+      "Length": 2129441408,
+      "CreationTime": "2026-11-26T22:52:42.1623714+07:00",
+      "LastWriteTime": "2026-11-26T23:01:05.2625+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L118.lnz",
+      "Length": 2140252160,
+      "CreationTime": "2026-11-26T22:52:42.1623714+07:00",
+      "LastWriteTime": "2026-11-26T23:01:12.01305+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L119.lnz",
+      "Length": 2144736640,
+      "CreationTime": "2026-11-26T22:52:42.1633762+07:00",
+      "LastWriteTime": "2026-11-26T23:02:19.7979238+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L120.lnz",
+      "Length": 2142183552,
+      "CreationTime": "2026-11-26T22:52:42.1633762+07:00",
+      "LastWriteTime": "2026-11-26T23:03:34.831489+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L121.lnz",
+      "Length": 2147207424,
+      "CreationTime": "2026-11-26T22:52:42.1633762+07:00",
+      "LastWriteTime": "2026-11-26T23:06:04.1508149+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L122.lnz",
+      "Length": 2112380928,
+      "CreationTime": "2026-11-26T22:52:42.1638015+07:00",
+      "LastWriteTime": "2026-11-26T23:07:54.4475028+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L123.lnz",
+      "Length": 2127228416,
+      "CreationTime": "2026-11-26T22:52:42.1638015+07:00",
+      "LastWriteTime": "2026-11-26T23:16:36.0374016+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L124.lnz",
+      "Length": 1100832768,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T23:31:15.4486837+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L125.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L126.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L127.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L128.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L129.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L12.lnz",
+      "Length": 2147483520,
+      "CreationTime": "2026-11-26T22:52:42.1588704+07:00",
+      "LastWriteTime": "2026-11-26T22:53:14.2066096+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L130.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1643775+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1643775+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L131.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1653762+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1653762+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L132.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1653762+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1653762+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L133.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1653762+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1653762+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L134.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1653762+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1653762+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L135.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1663787+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1663787+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L136.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1663787+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1663787+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L137.lnz",
+      "Length": 0,
+      "CreationTime": "2026-11-26T22:52:42.1663787+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1663787+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L13.lnz",
+      "Length": 2147483472,
+      "CreationTime": "2026-11-26T22:52:42.1598691+07:00",
+      "LastWriteTime": "2026-11-26T22:53:42.6504883+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L14.lnz",
+      "Length": 2147483456,
+      "CreationTime": "2026-11-26T22:52:42.1598691+07:00",
+      "LastWriteTime": "2026-11-26T22:53:50.8860188+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L15.lnz",
+      "Length": 2147483200,
+      "CreationTime": "2026-11-26T22:52:42.1598691+07:00",
+      "LastWriteTime": "2026-11-26T22:54:16.3037531+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L16.lnz",
+      "Length": 2147483520,
+      "CreationTime": "2026-11-26T22:52:42.1598691+07:00",
+      "LastWriteTime": "2026-11-26T22:54:25.7194547+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L17.lnz",
+      "Length": 2147483072,
+      "CreationTime": "2026-11-26T22:52:42.1598691+07:00",
+      "LastWriteTime": "2026-11-26T22:54:43.7265572+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L18.lnz",
+      "Length": 2147483520,
+      "CreationTime": "2026-11-26T22:52:42.1608685+07:00",
+      "LastWriteTime": "2026-11-26T22:56:01.9385276+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L19.lnz",
+      "Length": 2147483584,
+      "CreationTime": "2026-11-26T22:52:42.1608685+07:00",
+      "LastWriteTime": "2026-11-26T22:56:01.9520459+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.ind",
+      "Length": 459742536,
+      "CreationTime": "2026-11-26T22:52:41.8802117+07:00",
+      "LastWriteTime": "2026-11-26T22:52:42.1523551+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.jal",
+      "Length": 508200928,
+      "CreationTime": "2026-11-26T22:52:31.7939367+07:00",
+      "LastWriteTime": "2026-11-26T22:52:41.879211+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.lnz",
+      "Length": 2147483456,
+      "CreationTime": "2026-11-26T22:52:42.1588704+07:00",
+      "LastWriteTime": "2026-11-26T22:52:57.4351317+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.lpr",
+      "Length": 508200928,
+      "CreationTime": "2026-11-26T22:52:31.7950742+07:00",
+      "LastWriteTime": "2026-11-26T22:52:41.879211+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.lup",
+      "Length": 508200928,
+      "CreationTime": "2026-11-26T22:52:31.7950742+07:00",
+      "LastWriteTime": "2026-11-26T22:52:41.879211+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.sin",
+      "Length": 38524416,
+      "CreationTime": "2026-11-26T22:52:31.7950742+07:00",
+      "LastWriteTime": "2026-11-26T22:52:41.879211+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\csooc2945531720967806068L1.sle",
+      "Length": 38524416,
+      "CreationTime": "2026-11-26T22:52:31.7950742+07:00",
+      "LastWriteTime": "2026-11-26T22:52:41.879211+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\mesh13459668037037680018.cache",
+      "Length": 15333427,
+      "CreationTime": "2026-11-26T22:51:10.7277753+07:00",
+      "LastWriteTime": "2026-11-26T22:51:10.7378029+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\tmp14886199127297735983.policy",
+      "Length": 1178,
+      "CreationTime": "2026-11-26T22:50:56.0941579+07:00",
+      "LastWriteTime": "2026-11-26T22:50:56.0951582+07:00"
+    },
+    {
+      "FullName": "C:\\Users\\User\\Downloads\\mpg-design\\v4-full-wave\\scratch\\csbatch27865\\-1su7yk2r0zlgo\\comsolmethodexec.exe",
+      "Length": 267808,
+      "CreationTime": "2026-11-26T22:50:56.0871149+07:00",
+      "LastWriteTime": "2026-11-26T22:50:56.090625+07:00"
+    }
+  ],
+  "Bytes": 52477384293.0
+}

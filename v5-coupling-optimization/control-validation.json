@@ -1,0 +1,62 @@
+{
+  "status": "Small reference/control tests only; full-device convergence remains separate",
+  "cases": [
+    {
+      "name": "patch-basis-verified",
+      "maximumEnergyResidual": 0.0009148759049047994,
+      "maximumComplexSuperpositionError": 1.2697405053729996e-13,
+      "Y": {
+        "T": 0.7549635612564678,
+        "R": 0.24412156283862743
+      },
+      "X": {
+        "T": 0.7561946036645973,
+        "R": 0.24323200068238068
+      }
+    },
+    {
+      "name": "control-swept8",
+      "maximumEnergyResidual": 0.001610539007230849,
+      "maximumComplexSuperpositionError": 1.251230416767321e-13,
+      "Y": {
+        "T": 0.994251230723949,
+        "R": 0.004138230268820118
+      },
+      "X": {
+        "T": 0.8905604392583198,
+        "R": 0.10821786555674773
+      }
+    },
+    {
+      "name": "bare-background-control",
+      "maximumEnergyResidual": 0.00010804233601313662,
+      "maximumComplexSuperpositionError": 3.1106063782808446e-15,
+      "Y": {
+        "T": 0.9643795461947928,
+        "R": 0.03551373087117708
+      },
+      "X": {
+        "T": 0.9643780364672717,
+        "R": 0.03551392119671509
+      },
+      "analyticFresnel": {
+        "expectedT": 0.9645138923431094,
+        "expectedR": 0.03548610765689056,
+        "maximumTError": 0.00013647695744489763
+      }
+    },
+    {
+      "name": "pillar-background-control",
+      "maximumEnergyResidual": 0.010555285466987474,
+      "maximumComplexSuperpositionError": 1.1941242635392887e-13,
+      "Y": {
+        "T": 1.0069369717163563,
+        "R": 0.003618313750631259
+      },
+      "X": {
+        "T": 0.893662005076169,
+        "R": 0.10709523328285125
+      }
+    }
+  ]
+}

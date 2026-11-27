@@ -1,0 +1,55 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 22:33:41 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgFullPeriodicMesh.class
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 1426/1450 1445/1471
+           Current Progress:   5 % - Free Triangular
+Memory: 1456/1458 1470/1473
+Number of vertex elements: 9
+Number of edge elements: 246
+Number of boundary elements: 2556
+--         Current Progress:  27 % - Creating boundary mesh
+Memory: 1449/1458 1458/1473
+--         Current Progress:  27 % - Copy Face
+Number of vertex elements: 12
+Number of edge elements: 361
+Number of boundary elements: 3834
+Number of elements: 0
+----       Current Progress:  41 % - Copying mesh
+Memory: 1451/1458 1471/1473
+----       Current Progress:  41 % - Copy Face 2
+Number of vertex elements: 12
+Number of edge elements: 460
+Number of boundary elements: 5112
+Number of elements: 0
+-----      Current Progress:  55 % - Copying mesh
+Memory: 1452/1458 1471/1473
+-----      Current Progress:  55 % - Free Tetrahedral 1
+Number of vertex elements: 1164
+-----      Current Progress:  57 % - Analyzing domains
+Memory: 1549/1549 1577/1577
+-----      Current Progress:  59 % - Adjusting boundary mesh
+Memory: 1596/1596 1629/1629
+------     Current Progress:  64 % - Creating boundary mesh
+Memory: 1607/1621 1624/1641
+------     Current Progress:  65 % - Creating boundary mesh
+Memory: 1590/1621 1622/1641
+Number of edge elements: 10020
+Number of boundary elements: 65240
+-------    Current Progress:  71 % - Creating initial tetrahedra
+Memory: 1574/1621 1611/1644
+-------    Current Progress:  71 % - Respecting boundaries
+Memory: 1591/1621 1621/1644
+-------    Current Progress:  71 % - Inserting interior points
+Memory: 1622/1651 1699/1699
+-------    Current Progress:  71 % - Improving element quality
+Memory: 1620/1651 1666/1700
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 1620/1651 1680/1700
+Number of elements: 561657
+Minimum element quality: 0.1456
+Class run time: 41 s.
+Total time: 41 s.

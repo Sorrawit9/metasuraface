@@ -1,0 +1,12 @@
+# COMSOL models and compile artifacts (20-214 MB each, regenerate with the Java builders)
+*.mph
+*.mph.status
+*.class
+*.class.status
+*.recovery/
+# RCWA field dumps written by run_rcwa_v5.m (not read by any analysis script)
+*.mat
+# COMSOL batch scratch
+**/scratch/
+__pycache__/
+*.pyc

@@ -1,0 +1,49 @@
+{
+  "name": "rcwa-bias-xp05-yp10-m17",
+  "method": "Classical vector RCWA, exact rectangle Fourier coefficients, basic Laurent factorization; requires harmonic convergence",
+  "halfOrder": 17,
+  "harmonicCount": 1225,
+  "matrixSize": 2450,
+  "periodNm": 3600,
+  "inputOrder": [
+    "X",
+    "Y",
+    "D45",
+    "Cplus"
+  ],
+  "transmission": [
+    0.95397148755126837,
+    0.95350226667596116,
+    0.95574763904941951,
+    0.95172485686797215
+  ],
+  "reflection": [
+    0.046028512448757018,
+    0.0464977333240452,
+    0.04425236095061072,
+    0.048275143132058329
+  ],
+  "energyClosure": [
+    1.0000000000000253,
+    1.0000000000000064,
+    1.0000000000000302,
+    1.0000000000000304
+  ],
+  "selectedFour": [
+    0.59337786869294329,
+    0.58048333976317945,
+    0.59383326267023562,
+    0.58176391541528316
+  ],
+  "unpolarizedSelected": 0.58693060422806131,
+  "zero": [
+    0.011462256865828078,
+    0.008816029577158279,
+    0.0098315017121680184,
+    0.010000990405523508
+  ],
+  "runtimeSeconds": 16.7013317,
+  "lateralConvention": "exp(-i G.r), positive Fourier coefficient kernel; time exp(+i omega t)",
+  "phaseReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "limitation": "Energy closure is an algebra/solver consistency test, not a harmonic-convergence or fabricated-device proof. Four source right-hand sides are solved together using the same Maxwell operator."
+}

@@ -1,0 +1,26 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:15:16 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgVerification.class
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 714/732 731/750
+<---- Compile Equations: Wavelength Domain (2) in Study 1/Solution 1 (sol1) ----
+Started at Nov 27, 2026, 11:15:23 AM.
+Geometry shape function: Quadratic Lagrange
+           Current Progress:   0 % - Generating equations
+Memory: 779/785 814/821
+-------    Current Progress:  70 % - Solution 1
+Memory: 859/860 884/885
+---------- Current Progress: 100 % - Solution 1
+Memory: 878/952 894/975
+Time: 3 s.
+Physical memory: 952 MB
+Virtual memory: 975 MB
+Ended at Nov 27, 2026, 11:15:26 AM.
+----- Compile Equations: Wavelength Domain (2) in Study 1/Solution 1 (sol1) --->
+Class run time: 17 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgVerification_Verify.mph
+Save time: 1 s.
+Total time: 18 s.

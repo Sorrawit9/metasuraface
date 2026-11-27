@@ -1,0 +1,58 @@
+{
+  "name": "rcwa-nv-bias-xp10-ym10-m13",
+  "method": "Vector RCWA with exact rectangle Fourier geometry; requires harmonic and auxiliary-frame convergence",
+  "factorization": "normal",
+  "normalFrame": {
+    "normalGrid": 720,
+    "spacingNm": 5,
+    "harmonicExtensionIterations": 1600,
+    "lastUpdateNorm": 6.8112954256939473E-5,
+    "nearZeroFrameSamples": 0,
+    "pinnedBoundarySamples": 26716
+  },
+  "halfOrder": 13,
+  "harmonicCount": 729,
+  "matrixSize": 1458,
+  "periodNm": 3600,
+  "inputOrder": [
+    "X",
+    "Y",
+    "D45",
+    "Cplus"
+  ],
+  "transmission": [
+    0.97518651200407769,
+    0.97794438862945143,
+    0.97478630814753653,
+    0.97070885719925659
+  ],
+  "reflection": [
+    0.025963504666606126,
+    0.022958038411992662,
+    0.02662606247390471,
+    0.024968986876804117
+  ],
+  "energyClosure": [
+    1.0011500166706837,
+    1.0009024270414442,
+    1.0014123706214413,
+    0.99567784407606075
+  ],
+  "selectedFour": [
+    0.65552890773961092,
+    0.679010008262264,
+    0.65525544566077432,
+    0.6698117183470822
+  ],
+  "unpolarizedSelected": 0.66726945800093751,
+  "zero": [
+    0.0068671568978914965,
+    0.018847826688588858,
+    0.014913911416734919,
+    0.013737143872540955
+  ],
+  "runtimeSeconds": 17.269853,
+  "lateralConvention": "exp(-i G.r), positive Fourier coefficient kernel; time exp(+i omega t)",
+  "phaseReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "limitation": "Energy closure is an algebra/solver consistency test, not a harmonic-convergence or fabricated-device proof. Four source right-hand sides are solved together using the same Maxwell operator."
+}

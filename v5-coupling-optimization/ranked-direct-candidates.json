@@ -1,0 +1,74 @@
+{
+  "purpose": "Preliminary full-field ranking; photon noise assumes ideal calibration and Poisson counts. Harmonic convergence and independent checks remain separate.",
+  "halfOrder": 25,
+  "rank": [
+    {
+      "label": "d5-bias-xp05-yp10",
+      "name": "rcwa-d5-bias-xp05-yp10-m25",
+      "halfOrder": 25,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6526150381063001,
+      "condition2": 1.850263069730789,
+      "minDiattenuation": 0.9835264480445112,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.166957909398971,
+      "photonInformationScore": 0.1935374774741143,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002265671668085734,
+        0.0021968535843499373,
+        0.002036412443288748
+      ],
+      "maximumEnergyResidual": 0.013950490609057287
+    },
+    {
+      "label": "d5-bias-xp00-yp10-anglem02",
+      "name": "rcwa-d5-bias-xp00-yp10-anglem02-m25",
+      "halfOrder": 25,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6598978425807355,
+      "condition2": 1.8617834558379764,
+      "minDiattenuation": 0.9676764886742141,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.16266759368614,
+      "photonInformationScore": 0.1936983123265546,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0021665329950502537,
+        0.0022654468561638143,
+        0.002097481954403402
+      ],
+      "maximumEnergyResidual": 0.012247512229523139
+    },
+    {
+      "label": "d5-bias-xp00-yp10",
+      "name": "rcwa-d5-bias-xp00-yp10-m25",
+      "halfOrder": 25,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.659432441112481,
+      "condition2": 1.8640152591388677,
+      "minDiattenuation": 0.9681722071698857,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.191863734405503,
+      "photonInformationScore": 0.1926090612458082,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002156187366899831,
+        0.002274488119528903,
+        0.002100319211361281
+      ],
+      "maximumEnergyResidual": 0.012286887983090633
+    },
+    {
+      "label": "d5-bias-xm10-yp05",
+      "name": "rcwa-d5-bias-xm10-yp05-m25",
+      "halfOrder": 25,
+      "eligible": false,
+      "unpolarizedSelectedPower": 0.6614047716001977,
+      "condition2": 1.9608352066113603,
+      "minDiattenuation": 0.9696054585784327,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.685625777626055,
+      "photonInformationScore": 0.17588213489800494,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0021781448404194054,
+        0.0023761579831305018,
+        0.0020215625017261005
+      ],
+      "maximumEnergyResidual": 0.011507216537038456
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PASS_FRAME_PCG: periodic discrete harmonic manufactured solution and both Dirichlet components
+PASS_FRAME_PCG_2D: irregular pin mask and independent components match assembled direct solve

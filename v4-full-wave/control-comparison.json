@@ -1,0 +1,24 @@
+{
+  "kind": "Identical-pillar control: 2x2 repeat of the single-pillar lattice",
+  "shapeNm": [
+    225,
+    90,
+    600
+  ],
+  "pitchNm": 300,
+  "macroPeriodNm": 600,
+  "input": "Global y",
+  "expectedZeroOrderAmplitude": [
+    0.14322788292680014,
+    -0.9875942927784983
+  ],
+  "measuredZeroOrderAmplitude": [
+    0.14474023321029716,
+    -0.9873488165497747
+  ],
+  "complexAmplitudeAbsoluteDifference": 0.0015321429302979238,
+  "expectedTransmission": 0.9958567135763554,
+  "measuredZeroOrderPower": 0.9958074246197007,
+  "energySum": 0.9999999999917322,
+  "interpretation": "Passing this control supports consistent normalization, source polarization and reference planes across single-cell and 2x2 models; it does not validate the full metasurface."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "rcwa-baseline-p300-m13",
+  "method": "Classical vector RCWA, exact rectangle Fourier coefficients, basic Laurent factorization; requires harmonic convergence",
+  "halfOrder": 13,
+  "harmonicCount": 729,
+  "matrixSize": 1458,
+  "periodNm": 3600,
+  "inputOrder": [
+    "X",
+    "Y"
+  ],
+  "transmission": [
+    0.94607881191990806,
+    0.951480904298635
+  ],
+  "reflection": [
+    0.0539211880801002,
+    0.048519095701372979
+  ],
+  "energyClosure": [
+    1.0000000000000082,
+    1.000000000000008
+  ],
+  "selectedFour": [
+    0.54600357051820059,
+    0.52630272140960666
+  ],
+  "unpolarizedSelected": 0.53615314596390362,
+  "zero": [
+    0.013115483327144966,
+    0.016566910777435894
+  ],
+  "runtimeSeconds": 4.0831014,
+  "lateralConvention": "exp(-i G.r), positive Fourier coefficient kernel; time exp(+i omega t)",
+  "phaseReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "limitation": "Energy closure is an algebra/solver consistency test, not a harmonic-convergence or fabricated-device proof. D45/Cplus are not independently solved in this RCWA run."
+}

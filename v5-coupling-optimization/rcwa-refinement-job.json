@@ -1,0 +1,1 @@
+{"halfOrders":[17,21],"cases":[{"name":"baseline-p300","model":"v3-fem-300nm/finalized-result.json"},{"name":"bias-xp05-yp10","model":"v5-coupling-optimization/bias-xp05-yp10-proposal.json"},{"name":"bias-xp00-yp10","model":"v5-coupling-optimization/bias-xp00-yp10-proposal.json"},{"name":"bias-xp10-yp10","model":"v5-coupling-optimization/bias-xp10-yp10-proposal.json"}]}

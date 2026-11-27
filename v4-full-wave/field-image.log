@@ -1,0 +1,28 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 23:13:15 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgFieldImage.class
+           Current Progress:   0 % - Plotting
+Memory: 634/634 651/651
+           Current Progress:   1 % - Evaluating
+Memory: 642/644 657/660
+           Current Progress:   3 % - Evaluating
+Memory: 646/646 660/660
+           Current Progress:   2 % - Evaluating
+           Current Progress:   3 % - Plotting
+           Current Progress:   6 % - Evaluating
+Memory: 647/647 660/660
+--         Current Progress:  22 % - Evaluating
+Memory: 668/668 688/689
+-          Current Progress:  18 % - Evaluating
+Memory: 669/670 683/689
+--         Current Progress:  25 % - Evaluating
+Memory: 672/672 684/689
+--         Current Progress:  26 % - Evaluating
+Memory: 672/672 685/689
+---        Current Progress:  30 % - Generating image
+Memory: 751/751 757/757
+Class run time: 7 s.
+Total time: 7 s.

@@ -1,0 +1,13 @@
+{
+  "halfOrders": [
+    29,
+    33,
+    37
+  ],
+  "cases": [
+    {
+      "name": "c5-baseline-p300",
+      "model": "v5-coupling-optimization/c5-baseline-p300-proposal.json"
+    }
+  ]
+}

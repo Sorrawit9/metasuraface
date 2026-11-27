@@ -1,0 +1,89 @@
+{
+  "name": "rcwa-d5-bias-xp00-yp10-anglem02-m25",
+  "method": "Vector RCWA with exact rectangle Fourier geometry; requires harmonic and auxiliary-frame convergence",
+  "factorization": "normal",
+  "normalFrame": {
+    "normalGrid": 720,
+    "spacingNm": 5,
+    "harmonicExtensionIterations": 377,
+    "lastUpdateNorm": [],
+    "frameSolve": {
+      "solver": "pcg",
+      "flags": [
+        0,
+        0
+      ],
+      "relativeResidual": [
+        9.9136022973613866E-10,
+        9.5563049181963382E-10
+      ],
+      "explicitRelativeResidual": [
+        9.9136022973613866E-10,
+        9.5563049181963382E-10
+      ],
+      "iterations": [
+        377,
+        376
+      ],
+      "tolerance": 1E-9,
+      "maximumIterations": 1500
+    },
+    "nearZeroFrameSamples": 0,
+    "pinnedBoundarySamples": 26340
+  },
+  "halfOrder": 25,
+  "harmonicCount": 2601,
+  "matrixSize": 5202,
+  "periodNm": 3600,
+  "inputOrder": [
+    "X",
+    "Y",
+    "D45",
+    "Cplus"
+  ],
+  "transmission": [
+    0.97929272902745668,
+    0.9818996379894176,
+    0.9824039275521379,
+    0.98125796714970615
+  ],
+  "reflection": [
+    0.031662452413307111,
+    0.030170180750475825,
+    0.029328257463350986,
+    0.030989545079816966
+  ],
+  "energyClosure": [
+    1.0109551814407638,
+    1.0120698187398933,
+    1.0117321850154888,
+    1.0122475122295231
+  ],
+  "selectedFour": [
+    0.67145579711453784,
+    0.6483398880469331,
+    0.65312789766360546,
+    0.65705531989765
+  ],
+  "unpolarizedSelected": 0.65989784258073547,
+  "zero": [
+    0.0035689691882984727,
+    0.0021557067222146391,
+    0.002081027474581402,
+    0.0030627665335922925
+  ],
+  "runtimeSeconds": 123.0188551,
+  "lateralConvention": "exp(-i G.r), positive Fourier coefficient kernel; time exp(+i omega t)",
+  "phaseReference": "Unit input at pillar top, output at pillar/substrate interface. Channel powers and Stokes analyzers are reference-phase invariant.",
+  "limitation": "Energy closure is an algebra/solver consistency test, not a harmonic-convergence or fabricated-device proof. Four source right-hand sides are solved together using the same Maxwell operator.",
+  "layerSolver": "direct",
+  "modalSolve": {
+    "bottomProbeRelativeBackwardError": 4.4388832367041952E-16,
+    "sourceRelativeBackwardError": 2.9091519987469953E-16,
+    "bottomWarning": "",
+    "bottomWarningId": "",
+    "sourceWarning": "",
+    "sourceWarningId": ""
+  },
+  "inputSignature": "20906df0aa913f2f75a3daf712ebc8274abaf141cff131f5d7ecf594c1da51bd"
+}

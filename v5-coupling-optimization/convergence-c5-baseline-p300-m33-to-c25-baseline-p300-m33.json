@@ -1,0 +1,26 @@
+{
+  "kind": "auxiliary-grid",
+  "coarse": "rcwa-c5-baseline-p300-m33",
+  "fine": "rcwa-c25-baseline-p300-m33",
+  "interpretation": "Engineering numerical screening only; differences between refinements are not rigorous total-error bounds or astronomical calibration accuracy.",
+  "metrics": {
+    "selectedPowerDifferencePercentagePoints": 0.01020270556870706,
+    "maximumNormalizedAnalyzerComponentDifference": 0.0018934260718047602,
+    "conditionRelativeDifference": 0.0024155876875778803,
+    "worstShotNoiseVarianceRelativeDifference": 0.004775742917988435,
+    "maximumStokesTransferMatrixElement": 0.0024086119924213722,
+    "maximumNormalizedStokesDifferenceOver307States": 0.0035232708983969907,
+    "maximumEnergyResidual": 0.0017510470379913379
+  },
+  "checks": {
+    "powerDriftWithin2PercentagePoints": true,
+    "normalizedAnalyzerComponentDriftWithinPoint02": true,
+    "conditionRelativeDriftWithin5percent": true,
+    "worstNoiseVarianceDriftWithin5percent": true,
+    "normalizedStokesTransferDifferenceWithinPoint05": true,
+    "energyResidualWithin2percent": true,
+    "frameSolverConverged": true,
+    "modalSolveBackwardError": true
+  },
+  "passed": true
+}

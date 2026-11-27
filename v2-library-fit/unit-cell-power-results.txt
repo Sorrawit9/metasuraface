@@ -1,0 +1,4 @@
+Single repeated pillar 185 x 90 x 600 nm, pitch 360 nm, default S polarization.
+Semi-infinite silica output; NOT the finite-300-um-substrate library geometry.
+Wavelengths 460.2 and 460.7 nm; columns follow study solution order. Rows Rtotal,Ttotal,R+T.
+[[0.022368310952387168, 0.02281020905869255], [0.9776316999795427, 0.9771898021006942], [1.0000000109319298, 1.0000000111593867]]

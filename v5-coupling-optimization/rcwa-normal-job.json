@@ -1,0 +1,21 @@
+{
+  "halfOrders": [
+    13,
+    17,
+    21
+  ],
+  "cases": [
+    {
+      "name": "nv-baseline-p300",
+      "model": "v5-coupling-optimization/nv-baseline-p300-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp05-yp10",
+      "model": "v5-coupling-optimization/nv-bias-xp05-yp10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp10-yp10",
+      "model": "v5-coupling-optimization/nv-bias-xp10-yp10-proposal.json"
+    }
+  ]
+}

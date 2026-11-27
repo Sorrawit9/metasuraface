@@ -1,0 +1,19 @@
+{
+  "shapeNm": [
+    150,
+    150,
+    600
+  ],
+  "purpose": "Checks phase normalization for an actual square-pillar family in the mixed benchmark",
+  "singleCellExpectedAmplitude": [
+    -0.47000013636686183,
+    0.8436591962668996
+  ],
+  "pmlMacroCellAmplitude": [
+    -0.46781166719630574,
+    0.8450383462926133
+  ],
+  "convention": "Common minus sign is from the analytic periodic-port basis; sqrt(n) converts physical Ey to power-normalized amplitude",
+  "absoluteComplexDifference": 0.0025867841239463236,
+  "note": "This check rules out a large phase-reference discrepancy in this tested family; it is not a test of every library shape."
+}

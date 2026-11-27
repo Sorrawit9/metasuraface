@@ -1,0 +1,57 @@
+{
+  "purpose": "Preliminary full-field ranking; photon noise assumes ideal calibration and Poisson counts. Harmonic convergence and independent checks remain separate.",
+  "halfOrder": 21,
+  "rank": [
+    {
+      "label": "nv-bias-xp05-yp10",
+      "name": "rcwa-nv-bias-xp05-yp10-m21",
+      "halfOrder": 21,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.655867826936105,
+      "condition2": 1.9493551940195475,
+      "minDiattenuation": 0.9952475892578156,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 5.643182981325388,
+      "photonInformationScore": 0.17720495743434755,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002351561724231297,
+        0.0023065376364114886,
+        0.0018760499611901033
+      ],
+      "maximumEnergyResidual": 0.008944558232146349
+    },
+    {
+      "label": "nv-bias-xp10-yp10",
+      "name": "rcwa-nv-bias-xp10-yp10-m21",
+      "halfOrder": 21,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6686741908799028,
+      "condition2": 2.0281195506804526,
+      "minDiattenuation": 0.9965198615655128,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 6.089957311337015,
+      "photonInformationScore": 0.16420476349455,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.002461384191623088,
+        0.002255416656292476,
+        0.001814025896635307
+      ],
+      "maximumEnergyResidual": 0.008142555957035169
+    },
+    {
+      "label": "nv-baseline-p300",
+      "name": "rcwa-nv-baseline-p300-m21",
+      "halfOrder": 21,
+      "eligible": true,
+      "unpolarizedSelectedPower": 0.6370559031750381,
+      "condition2": 2.2726336533214555,
+      "minDiattenuation": 0.9927522866073515,
+      "worstPolarizationNoiseVariancePerIncidentPhoton": 8.033477730291713,
+      "photonInformationScore": 0.12447909032339943,
+      "idealUnpolarizedShotNoiseStdAt1e6IncidentPhotons": [
+        0.0028325045099356987,
+        0.002207939858091093,
+        0.001830920476606056
+      ],
+      "maximumEnergyResidual": 0.008696280955804658
+    }
+  ]
+}

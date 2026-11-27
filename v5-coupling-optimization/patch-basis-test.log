@@ -1,0 +1,113 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:16:40 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgVerification.class
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 27, 2026, 11:16:46 AM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 628/630 644/646
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   1 % - Compile Equations: Wavelength Domain
+Memory: 691/695 729/735
+           Current Progress:   1 % - Creating visualization mesh
+Memory: 723/725 733/736
+Time: 2 s.
+Physical memory: 730 MB
+Virtual memory: 739 MB
+Ended at Nov 27, 2026, 11:16:48 AM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 27, 2026, 11:16:48 AM.
+           Current Progress:   1 % - Dependent Variables 1
+Memory: 744/744 759/759
+Solution time: 0 s.
+Physical memory: 744 MB
+Virtual memory: 759 MB
+Ended at Nov 27, 2026, 11:16:48 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 27, 2026, 11:16:49 AM.
+Parametric solver
+Linear solver
+Number of degrees of freedom solved for: 152204.
+  
+Parameter basis = 0.
+----       Current Progress:  46 % - Assembling sparsity pattern
+Memory: 837/837 879/879
+----       Current Progress:  48 % - Assembling matrices
+Memory: 1022/1038 1038/1055
+Symmetric matrices found.
+Scales for dependent variables:
+Electric Field (comp1.E): 7.8e+06
+Explicit-Orthonormal null-space function used.
+----       Current Progress:  48 % - 
+Memory: 896/1038 912/1055
+----       Current Progress:  48 % - Matrix factorization
+Memory: 982/1038 999/1055
+----       Current Progress:  49 % - Matrix factorization
+Memory: 1360/1360 2389/2390
+-----      Current Progress:  50 % - Matrix factorization
+Memory: 1526/1526 2398/2398
+-----      Current Progress:  52 % - Matrix factorization
+Memory: 1677/1677 2422/2422
+-----      Current Progress:  56 % - Matrix factorization
+Memory: 2141/2141 2426/2426
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+-----      Current Progress:  58 % - Solving linear system
+Memory: 2234/2255 2413/2435
+   1        0.93   1.0000000        0.93    1    1    1  3.8e-13  1.9e-12
+  
+Parameter basis = 1e-06.
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+-------    Current Progress:  71 % - Solving linear system
+Memory: 2253/2296 2429/2476
+   1        0.93   1.0000000        0.93    2    1    2  4.5e-13  2.5e-12
+  
+Parameter basis = 2e-06.
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+--------   Current Progress:  85 % - Solving linear system
+Memory: 2247/2296 2423/2476
+   1        0.93   1.0000000        0.93    3    1    3  3.6e-13    2e-12
+  
+Parameter basis = 3e-06.
+--------   Current Progress:  87 % - Assembling residual
+Memory: 2245/2296 2421/2476
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+---------  Current Progress:  99 % - Solving linear system
+Memory: 2250/2296 2425/2476
+   1        0.93   1.0000000        0.93    4    1    4  5.6e-13  3.4e-12
+---------- Current Progress: 100 % - 
+Memory: 2248/2296 2423/2476
+Solution time: 17 s.
+Physical memory: 2.3 GB
+Virtual memory: 2.48 GB
+Ended at Nov 27, 2026, 11:17:06 AM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 959/2296 1063/2476
+<---- Compile Equations: Wavelength Domain (2) in Study 1/Solution 1 (sol1) ----
+Started at Nov 27, 2026, 11:17:06 AM.
+Geometry shape function: Quadratic Lagrange
+           Current Progress:   0 % - Generating equations
+Memory: 962/2296 1066/2476
+---------- Current Progress: 100 % - Solution 1
+Memory: 841/2296 940/2476
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 839/2296 937/2476
+Time: 2 s.
+Physical memory: 977 MB
+Virtual memory: 1078 MB
+Ended at Nov 27, 2026, 11:17:08 AM.
+----- Compile Equations: Wavelength Domain (2) in Study 1/Solution 1 (sol1) --->
+Class run time: 29 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgVerification_Verify.mph
+Save time: 0 s.
+Total time: 29 s.

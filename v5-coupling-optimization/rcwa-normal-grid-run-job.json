@@ -1,0 +1,99 @@
+{
+  "halfOrders": [
+    13
+  ],
+  "cases": [
+    {
+      "name": "nv-bias-xm10-ym10",
+      "model": "v5-coupling-optimization/nv-bias-xm10-ym10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm10-ym05",
+      "model": "v5-coupling-optimization/nv-bias-xm10-ym05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm10-yp00",
+      "model": "v5-coupling-optimization/nv-bias-xm10-yp00-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm10-yp05",
+      "model": "v5-coupling-optimization/nv-bias-xm10-yp05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm10-yp10",
+      "model": "v5-coupling-optimization/nv-bias-xm10-yp10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm05-ym10",
+      "model": "v5-coupling-optimization/nv-bias-xm05-ym10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm05-ym05",
+      "model": "v5-coupling-optimization/nv-bias-xm05-ym05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm05-yp00",
+      "model": "v5-coupling-optimization/nv-bias-xm05-yp00-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm05-yp05",
+      "model": "v5-coupling-optimization/nv-bias-xm05-yp05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xm05-yp10",
+      "model": "v5-coupling-optimization/nv-bias-xm05-yp10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp00-ym10",
+      "model": "v5-coupling-optimization/nv-bias-xp00-ym10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp00-ym05",
+      "model": "v5-coupling-optimization/nv-bias-xp00-ym05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp00-yp00",
+      "model": "v5-coupling-optimization/nv-bias-xp00-yp00-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp00-yp05",
+      "model": "v5-coupling-optimization/nv-bias-xp00-yp05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp00-yp10",
+      "model": "v5-coupling-optimization/nv-bias-xp00-yp10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp05-ym10",
+      "model": "v5-coupling-optimization/nv-bias-xp05-ym10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp05-ym05",
+      "model": "v5-coupling-optimization/nv-bias-xp05-ym05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp05-yp00",
+      "model": "v5-coupling-optimization/nv-bias-xp05-yp00-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp05-yp05",
+      "model": "v5-coupling-optimization/nv-bias-xp05-yp05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp10-ym10",
+      "model": "v5-coupling-optimization/nv-bias-xp10-ym10-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp10-ym05",
+      "model": "v5-coupling-optimization/nv-bias-xp10-ym05-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp10-yp00",
+      "model": "v5-coupling-optimization/nv-bias-xp10-yp00-proposal.json"
+    },
+    {
+      "name": "nv-bias-xp10-yp05",
+      "model": "v5-coupling-optimization/nv-bias-xp10-yp05-proposal.json"
+    }
+  ]
+}

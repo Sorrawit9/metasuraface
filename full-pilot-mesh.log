@@ -1,0 +1,54 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 22:21:14 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgFullPilot.class
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 1296/1303 1307/1315
+           Current Progress:   0 % - Free Tetrahedral 1
+Memory: 1307/1313 1320/1326
+Number of vertex elements: 1164
+           Current Progress:   5 % - Analyzing domains
+Memory: 1406/1406 1446/1446
+-          Current Progress:  10 % - Adjusting boundary mesh
+Memory: 1459/1459 1500/1500
+-          Current Progress:  19 % - Adjusting boundary mesh
+Memory: 1471/1489 1496/1520
+--         Current Progress:  21 % - Creating boundary mesh
+Memory: 1473/1489 1497/1520
+--         Current Progress:  22 % - Creating boundary mesh
+Memory: 1456/1489 1487/1520
+Number of edge elements: 10040
+Number of boundary elements: 66144
+---        Current Progress:  35 % - Creating initial tetrahedra
+Memory: 1433/1489 1457/1520
+---        Current Progress:  36 % - Respecting boundaries
+Memory: 1457/1489 1483/1520
+---        Current Progress:  36 % - Inserting interior points
+Memory: 1492/1501 1566/1569
+---        Current Progress:  36 % - Improving element quality
+Memory: 1495/1511 1530/1569
+---        Current Progress:  37 % - Improving element quality
+Memory: 1491/1511 1537/1569
+---------  Current Progress:  99 % - Finalizing mesh
+Number of elements: 565325
+Minimum element quality: 0.1339
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 1474/1511 1504/1569
+----       Current Progress:  47 % - Generating equations
+Memory: 1519/1523 1541/1569
+------     Current Progress:  60 % - Generating equations
+Memory: 1671/1671 1800/1800
+------     Current Progress:  66 % - Generating equations
+Memory: 1844/1844 1865/1865
+---        Current Progress:  39 % - Generating equations
+Memory: 1842/1847 1863/1869
+-----      Current Progress:  54 % - Generating equations
+Memory: 1685/1847 1711/1869
+------     Current Progress:  60 % - Generating equations
+Memory: 1946/1970 1970/1992
+-------    Current Progress:  72 % - Generating equations
+Memory: 1969/1970 1991/1992
+Class run time: 96 s.
+Total time: 96 s.

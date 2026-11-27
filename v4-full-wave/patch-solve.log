@@ -1,0 +1,198 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 22:28:46 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgPatchSolve.class
+---------- Current Progress: 100 % - Analyzing geometry
+Memory: 653/667 667/681
+           Current Progress:   0 % - Free tetrahedral
+Memory: 659/667 670/681
+Number of vertex elements: 44
+--         Current Progress:  23 % - Creating boundary mesh
+Memory: 670/684 692/702
+Number of edge elements: 584
+Number of boundary elements: 5480
+------     Current Progress:  64 % - Improving element quality
+Memory: 684/684 708/708
+Number of elements: 49085
+Minimum element quality: 0.2092
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 684/684 705/708
+----       Current Progress:  47 % - Generating equations
+Memory: 703/704 719/720
+------     Current Progress:  60 % - Generating equations
+Memory: 699/707 716/723
+---        Current Progress:  39 % - Generating equations
+Memory: 790/795 807/813
+-----      Current Progress:  54 % - Generating equations
+Memory: 793/795 810/813
+-------    Current Progress:  72 % - Generating equations
+Memory: 787/795 803/813
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 26, 2026, 10:28:54 PM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 808/808 824/824
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 4 cores in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   1 % - Compile Equations: Wavelength Domain
+Memory: 974/985 984/996
+Time: 1 s.
+Physical memory: 999 MB
+Virtual memory: 1009 MB
+Ended at Nov 26, 2026, 10:28:55 PM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 26, 2026, 10:28:55 PM.
+           Current Progress:   1 % - Dependent Variables 1
+Memory: 1014/1022 1040/1040
+Solution time: 0 s.
+Physical memory: 1.02 GB
+Virtual memory: 1.04 GB
+Ended at Nov 26, 2026, 10:28:55 PM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+<---- Stationary Solver 1 in Study 1/Solution 1 (sol1) -------------------------
+Started at Nov 26, 2026, 10:28:55 PM.
+Linear solver
+Number of degrees of freedom solved for: 316940.
+-          Current Progress:  12 % - Stationary Solver 1
+Memory: 1106/1111 1114/1120
+-          Current Progress:  16 % - Assembling sparsity pattern
+Memory: 1222/1222 1231/1231
+-          Current Progress:  19 % - Assembling matrices
+Memory: 1426/1426 1605/1605
+---        Current Progress:  31 % - Assembling matrices
+Memory: 1479/1580 1496/1605
+Nonsymmetric matrix found.
+Scales for dependent variables:
+Electric Field (comp1.E): 1.9e+03
+S-Parameter (comp1.Sparam1): 0.22
+S-Parameter (comp1.Sparam10): 0.075
+S-Parameter (comp1.Sparam11): 1
+S-Parameter (comp1.Sparam12): 0.49
+S-Parameter (comp1.Sparam13): 0.51
+S-Parameter (comp1.Sparam14): 0.54
+S-Parameter (comp1.Sparam15): 0.55
+S-Parameter (comp1.Sparam16): 0.43
+S-Parameter (comp1.Sparam17): 0.44
+S-Parameter (comp1.Sparam18): 0.75
+S-Parameter (comp1.Sparam19): 0.76
+S-Parameter (comp1.Sparam2): 0.069
+S-Parameter (comp1.Sparam20): 1
+S-Parameter (comp1.Sparam21): 0.75
+S-Parameter (comp1.Sparam22): 0.76
+S-Parameter (comp1.Sparam23): 0.43
+S-Parameter (comp1.Sparam24): 0.44
+S-Parameter (comp1.Sparam25): 0.54
+S-Parameter (comp1.Sparam26): 0.55
+S-Parameter (comp1.Sparam27): 0.49
+S-Parameter (comp1.Sparam28): 0.51
+S-Parameter (comp1.Sparam3): 0.075
+S-Parameter (comp1.Sparam4): 0.056
+S-Parameter (comp1.Sparam5): 0.061
+S-Parameter (comp1.Sparam6): 0.22
+S-Parameter (comp1.Sparam7): 0.056
+S-Parameter (comp1.Sparam8): 0.061
+S-Parameter (comp1.Sparam9): 0.069
+---        Current Progress:  31 % - 
+Memory: 1548/1589 1635/1638
+Explicit-Orthonormal null-space function used.
+---        Current Progress:  31 % - Matrix factorization
+Memory: 1724/1946 1821/2063
+---        Current Progress:  32 % - Matrix factorization
+Memory: 3549/3549 6548/6548
+---        Current Progress:  33 % - Matrix factorization
+Memory: 3577/3577 6549/6549
+---        Current Progress:  34 % - Matrix factorization
+Memory: 3579/3579 6550/6550
+---        Current Progress:  35 % - Matrix factorization
+Memory: 3601/3601 6550/6550
+---        Current Progress:  37 % - Matrix factorization
+Memory: 3602/3602 6550/6550
+---        Current Progress:  38 % - Matrix factorization
+---        Current Progress:  39 % - Matrix factorization
+Memory: 3603/3603 6550/6550
+----       Current Progress:  40 % - Matrix factorization
+Memory: 3623/3623 6550/6550
+----       Current Progress:  41 % - Matrix factorization
+----       Current Progress:  43 % - Matrix factorization
+Memory: 3638/3638 6550/6550
+----       Current Progress:  44 % - Matrix factorization
+----       Current Progress:  45 % - Matrix factorization
+----       Current Progress:  46 % - Matrix factorization
+Memory: 3639/3639 6550/6550
+----       Current Progress:  47 % - Matrix factorization
+----       Current Progress:  48 % - Matrix factorization
+----       Current Progress:  49 % - Matrix factorization
+Memory: 3640/3640 6550/6550
+-----      Current Progress:  50 % - Matrix factorization
+-----      Current Progress:  51 % - Matrix factorization
+-----      Current Progress:  52 % - Matrix factorization
+-----      Current Progress:  53 % - Matrix factorization
+-----      Current Progress:  54 % - Matrix factorization
+Memory: 3641/3641 6550/6550
+-----      Current Progress:  55 % - Matrix factorization
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 3639/3657 6534/6561
+-----      Current Progress:  58 % - Matrix factorization
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 3640/3657 6534/6561
+------     Current Progress:  60 % - Matrix factorization
+------     Current Progress:  61 % - Matrix factorization
+------     Current Progress:  62 % - Matrix factorization
+------     Current Progress:  63 % - Matrix factorization
+Memory: 3641/3657 6534/6561
+------     Current Progress:  64 % - Matrix factorization
+------     Current Progress:  65 % - Matrix factorization
+Memory: 3642/3657 6534/6561
+------     Current Progress:  66 % - Matrix factorization
+------     Current Progress:  67 % - Matrix factorization
+------     Current Progress:  68 % - Matrix factorization
+Memory: 3658/3658 6534/6561
+------     Current Progress:  69 % - Matrix factorization
+Memory: 3659/3659 6534/6561
+-------    Current Progress:  70 % - Matrix factorization
+-------    Current Progress:  71 % - Matrix factorization
+-------    Current Progress:  72 % - Matrix factorization
+-------    Current Progress:  73 % - Matrix factorization
+Memory: 3662/3662 6537/6561
+-------    Current Progress:  74 % - Matrix factorization
+Memory: 3663/3663 6537/6561
+-------    Current Progress:  75 % - Matrix factorization
+Memory: 3664/3664 6538/6561
+-------    Current Progress:  76 % - Matrix factorization
+Memory: 3665/3665 6538/6561
+-------    Current Progress:  77 % - Matrix factorization
+-------    Current Progress:  78 % - Matrix factorization
+-------    Current Progress:  79 % - Matrix factorization
+Memory: 3666/3666 6538/6561
+--------   Current Progress:  80 % - Matrix factorization
+--------   Current Progress:  81 % - Matrix factorization
+--------   Current Progress:  82 % - Matrix factorization
+Memory: 3667/3667 6538/6561
+--------   Current Progress:  83 % - Matrix factorization
+--------   Current Progress:  84 % - Matrix factorization
+--------   Current Progress:  85 % - Matrix factorization
+--------   Current Progress:  86 % - Matrix factorization
+--------   Current Progress:  87 % - Matrix factorization
+--------   Current Progress:  88 % - Matrix factorization
+--------   Current Progress:  89 % - Matrix factorization
+---------  Current Progress:  90 % - Matrix factorization
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+---------- Current Progress: 100 % - Solving linear system
+Memory: 3665/3668 6539/6561
+   1           1   1.0000000           1    1    1    1  4.6e-13  1.6e-09
+---------- Current Progress: 100 % - 
+Memory: 5783/6123 6304/6668
+Solution time: 51 s.
+Physical memory: 6.12 GB
+Virtual memory: 6.67 GB
+Ended at Nov 26, 2026, 10:29:46 PM.
+----- Stationary Solver 1 in Study 1/Solution 1 (sol1) ------------------------>
+Class run time: 61 s.
+Total time: 61 s.

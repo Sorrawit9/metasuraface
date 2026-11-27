@@ -1,0 +1,18 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Thu Nov 26 21:01:20 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgProbe.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 419/421 440/443
+           Current Progress:   0 % - Block 1
+Memory: 424/424 442/443
+           Current Progress:   9 % - Form Union
+Memory: 432/432 447/448
+           Current Progress:   9 % - Performing Boolean operation
+---------- Current Progress: 100 % - Updating selections
+Class run time: 4 s.
+Saving model: C:\Users\User\Downloads\mpg-design\v2-library-fit\probe_MpgProbe.mph
+Save time: 2 s.
+Total time: 6 s.

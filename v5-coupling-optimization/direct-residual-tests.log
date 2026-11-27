@@ -1,0 +1,10 @@
+RCWA_EIG_START M=3 size=98 elapsed=0.3s
+RCWA_DONE M=3 elapsed=0.3s T=[0.979722 1.007028] R=[0.006077 0.007477] selected=[0.000000 0.000000]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.979722 1.007028] R=[0.006077 0.007477] selected=[0.000000 0.000000]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.976948 0.914817] R=[0.023052 0.085183] selected=[0.187609 0.356642]
+RCWA_EIG_START M=3 size=98 elapsed=0.0s
+RCWA_DONE M=3 elapsed=0.0s T=[0.976948 0.914817] R=[0.023052 0.085183] selected=[0.187609 0.356642]
+PASS_DIRECT_BOUNDARY: four RHS complex fields match original S-matrix for rotated unitcell and mixed nine-pillar grating
+PASS_FRAME_PCG: periodic discrete harmonic manufactured solution and both Dirichlet components

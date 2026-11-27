@@ -1,0 +1,62 @@
+<section id="mpg-v5-channel-comparison">
+  <h2>แสงที่เข้าช่องวัดทั้งสี่</h2>
+  <div class="viz-controls">
+    <label class="form-label" for="mpg-v5-input">โพลาไรเซชันขาเข้า
+      <select id="mpg-v5-input" class="form-select">
+        <option value="0">ไม่มีโพลาไรเซชัน</option>
+        <option value="1">แนว X</option>
+        <option value="2">แนว Y</option>
+        <option value="3">แนว 45°</option>
+        <option value="4">วงกลม (V = +1)</option>
+      </select>
+    </label>
+  </div>
+  <svg class="mpg-v5-spots" width="100%" role="img" aria-label="เปรียบเทียบกำลังแสงในสี่ช่องของแบบเดิมกับแบบปรับ"></svg>
+  <p class="text-small text-muted tabular-nums" aria-live="polite" data-total></p>
+  <script type="application/json" data-matrices>__MPG_MATCHED_MATRICES__</script>
+</section>
+<style>
+  #mpg-v5-channel-comparison { display:grid; gap:calc(var(--font-size-base) * .6); }
+  #mpg-v5-channel-comparison .mpg-v5-spots { display:block; color:var(--foreground); }
+  #mpg-v5-channel-comparison .axis { stroke:var(--border); }
+  #mpg-v5-channel-comparison .spot { fill:var(--viz-series-1,var(--blue)); }
+  #mpg-v5-channel-comparison .value { font-variant-numeric:tabular-nums; }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('mpg-v5-channel-comparison');
+  const models = JSON.parse(root.querySelector('[data-matrices]').textContent);
+  const choice = root.querySelector('select');
+  const svg = root.querySelector('.mpg-v5-spots');
+  const total = root.querySelector('[data-total]');
+  const states = [[1,0,0,0],[1,1,0,0],[1,-1,0,0],[1,0,1,0],[1,0,0,1]];
+  const offsets = [[0,-1],[1,0],[0,1],[-1,0]];
+  const orders = ['(0,+1)','(+1,0)','(0,−1)','(−1,0)'];
+  const format = v => (100 * v).toFixed(1) + '%';
+  function render() {
+    const width = Math.round(root.getBoundingClientRect().width) || 320;
+    const state = states[Number(choice.value)] || states[0];
+    const spacing = Math.min(82, width / 7.5);
+    const height = 220;
+    svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    svg.setAttribute('height', height);
+    const sums = [];
+    svg.innerHTML = models.map((model, index) => {
+      const x = (index + .5) * width / 2, y = 108;
+      const name = index ? 'แบบปรับ' : 'แบบเดิม';
+      const powers = model.matrix.map(row => row.reduce((sum, value, i) => sum + value * state[i], 0));
+      sums.push(powers.reduce((sum, value) => sum + value, 0));
+      const spots = offsets.map(([dx,dy], i) => {
+        const sx = x + dx * spacing, sy = y + dy * 54;
+        const radius = 30 * Math.sqrt(Math.max(0, powers[i]));
+        return `<circle class="spot" cx="${sx}" cy="${sy}" r="${radius}" data-tooltip="${orders[i]} ${format(powers[i])} ของแสงขาเข้า"/><text class="value" x="${sx}" y="${sy+25}" text-anchor="middle" fill="currentColor">${format(powers[i])}</text>`;
+      }).join('');
+      return `<text x="${x}" y="16" text-anchor="middle" fill="currentColor">${name}</text><line class="axis" x1="${x-spacing}" x2="${x+spacing}" y1="${y}" y2="${y}"/><line class="axis" x1="${x}" x2="${x}" y1="${y-54}" y2="${y+54}"/>${spots}`;
+    }).join('');
+    total.textContent = `แสงรวมสี่ช่อง · แบบเดิม ${format(sums[0])} · แบบปรับ ${format(sums[1])}`;
+  }
+  choice.addEventListener('change', render);
+  new ResizeObserver(render).observe(root);
+  render();
+})();
+</script>

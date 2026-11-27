@@ -1,0 +1,7 @@
+RCWA_EIG_START M=0 size=2 elapsed=0.1s
+RCWA_DONE M=0 elapsed=0.2s T=[0.964514 0.964514] R=[0.035486 0.035486] selected=[0.000000 0.000000]
+RCWA_EIG_START M=0 size=2 elapsed=0.0s
+RCWA_DONE M=0 elapsed=0.0s T=[0.964514 0.964514] R=[0.035486 0.035486] selected=[0.000000 0.000000]
+RCWA_EIG_START M=0 size=2 elapsed=0.0s
+RCWA_DONE M=0 elapsed=0.0s T=[0.622631 0.622631] R=[0.377369 0.377369] selected=[0.000000 0.000000]
+PASS_RCWA_PLANAR_REFERENCES: air, silica, TiO2 slabs; complex phase and energy

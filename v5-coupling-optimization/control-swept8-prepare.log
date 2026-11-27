@@ -1,0 +1,87 @@
+*******************************************
+***COMSOL 6.4.0.293 progress output file***
+*******************************************
+Fri Nov 27 11:33:39 ICT 2026
+COMSOL Multiphysics 6.4 (Build: 293) starting in batch mode
+Running: C:\Users\User\Downloads\mpg-design\MpgSweptPml.class
+---------- Current Progress: 100 % - Creating visualization mesh
+Memory: 531/533 535/694
+           Current Progress:   0 % - Free Triangular
+Memory: 534/537 538/694
+Number of vertex elements: 15
+Number of edge elements: 129
+Number of boundary elements: 692
+-          Current Progress:  14 % - Creating boundary mesh
+Memory: 538/540 551/694
+-          Current Progress:  14 % - Copy Face
+Number of vertex elements: 20
+Number of edge elements: 182
+Number of boundary elements: 1038
+Number of elements: 0
+--         Current Progress:  23 % - Copying mesh
+Memory: 539/540 551/694
+--         Current Progress:  23 % - Copy Face 2
+Number of vertex elements: 20
+Number of edge elements: 212
+Number of boundary elements: 1384
+Number of elements: 0
+---        Current Progress:  31 % - Copying mesh
+---        Current Progress:  31 % - Free Tetrahedral
+Number of vertex elements: 52
+Number of edge elements: 484
+Number of boundary elements: 3378
+----       Current Progress:  43 % - Improving element quality
+Memory: 547/547 557/694
+Number of elements: 18292
+Minimum element quality: 0.2289
+------     Current Progress:  60 % - Finalizing mesh
+Memory: 549/549 557/694
+------     Current Progress:  60 % - Swept
+Number of vertex elements: 56
+Number of edge elements: 540
+Number of boundary elements: 3662
+Number of elements: 19028
+Minimum element quality: 0.2289
+--------   Current Progress:  80 % - Finalizing mesh
+Memory: 550/550 557/694
+--------   Current Progress:  80 % - Swept 2
+Number of vertex elements: 60
+Number of edge elements: 596
+Number of boundary elements: 3946
+Number of elements: 19764
+Minimum element quality: 0.2289
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 552/552 561/694
+<---- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) --------
+Started at Nov 27, 2026, 11:33:49 AM.
+Geometry shape function: Quadratic Lagrange
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 1 core in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 651/651 654/694
+Running on Intel64 Family 6 Model 198 Stepping 2, GenuineIntel.
+Using 1 socket with 1 core in total on DESKTOP-CQNJ353.
+Available memory: 32.10 GB.
+---        Current Progress:  38 % - Compile Equations: Wavelength Domain
+Memory: 702/702 701/701
+-----      Current Progress:  50 % - Compile Equations: Wavelength Domain
+Memory: 700/707 697/708
+Time: 2 s.
+Physical memory: 707 MB
+Virtual memory: 708 MB
+Ended at Nov 27, 2026, 11:33:51 AM.
+----- Compile Equations: Wavelength Domain in Study 1/Solution 1 (sol1) ------->
+<---- Dependent Variables 1 in Study 1/Solution 1 (sol1) -----------------------
+Started at Nov 27, 2026, 11:33:51 AM.
+-----      Current Progress:  50 % - Dependent Variables 1
+Memory: 711/716 705/710
+Solution time: 0 s.
+Physical memory: 716 MB
+Virtual memory: 710 MB
+Ended at Nov 27, 2026, 11:33:51 AM.
+----- Dependent Variables 1 in Study 1/Solution 1 (sol1) ---------------------->
+Class run time: 12 s.
+Saving model: C:\Users\User\Downloads\mpg-design\MpgSweptPml_Swept.mph
+Save time: 0 s.
+Total time: 12 s.

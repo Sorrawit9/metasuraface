@@ -1,0 +1,12 @@
+RCWA_EIG_START M=3 size=98 elapsed=0.2s
+RCWA_DONE M=3 elapsed=0.3s T=[0.857995 0.991007] R=[0.142005 0.008993] selected=[0.000000 0.000000]
+UNIT_CELL M=3 maxPowerError=0.0395702 maxComplexError=0.4904
+RCWA_EIG_START M=5 size=242 elapsed=0.0s
+RCWA_DONE M=5 elapsed=0.1s T=[0.869049 0.994558] R=[0.130951 0.005442] selected=[0.000000 0.000000]
+UNIT_CELL M=5 maxPowerError=0.0285166 maxComplexError=0.261289
+RCWA_EIG_START M=7 size=450 elapsed=0.5s
+RCWA_DONE M=7 elapsed=0.8s T=[0.880129 0.995256] R=[0.119871 0.004744] selected=[0.000000 0.000000]
+UNIT_CELL M=7 maxPowerError=0.0174368 maxComplexError=0.193389
+RCWA_EIG_START M=9 size=722 elapsed=0.1s
+RCWA_DONE M=9 elapsed=0.9s T=[0.884520 0.995543] R=[0.115480 0.004457] selected=[0.000000 0.000000]
+UNIT_CELL M=9 maxPowerError=0.0130452 maxComplexError=0.164656
