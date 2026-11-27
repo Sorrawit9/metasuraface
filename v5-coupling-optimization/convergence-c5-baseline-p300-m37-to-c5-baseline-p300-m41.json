@@ -1,0 +1,26 @@
+{
+  "kind": "harmonic",
+  "coarse": "rcwa-c5-baseline-p300-m37",
+  "fine": "rcwa-c5-baseline-p300-m41",
+  "interpretation": "Engineering numerical screening only; differences between refinements are not rigorous total-error bounds or astronomical calibration accuracy.",
+  "metrics": {
+    "selectedPowerDifferencePercentagePoints": 0.21257853955587436,
+    "maximumNormalizedAnalyzerComponentDifference": 0.017751326924124622,
+    "conditionRelativeDifference": 0.013343722996329355,
+    "worstShotNoiseVarianceRelativeDifference": 0.03674488456722269,
+    "maximumStokesTransferMatrixElement": 0.024303377185755703,
+    "maximumNormalizedStokesDifferenceOver307States": 0.027753863693973924,
+    "maximumEnergyResidual": 0.002483517613834474
+  },
+  "checks": {
+    "powerDriftWithin2PercentagePoints": true,
+    "normalizedAnalyzerComponentDriftWithinPoint02": true,
+    "conditionRelativeDriftWithin5percent": true,
+    "worstNoiseVarianceDriftWithin5percent": true,
+    "normalizedStokesTransferDifferenceWithinPoint05": true,
+    "energyResidualWithin2percent": true,
+    "frameSolverConverged": true,
+    "modalSolveBackwardError": true
+  },
+  "passed": true
+}

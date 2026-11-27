@@ -1,0 +1,26 @@
+{
+  "kind": "harmonic",
+  "coarse": "rcwa-c5-bias-xp05-yp10-m41",
+  "fine": "rcwa-c5-bias-xp05-yp10-m45",
+  "interpretation": "Engineering numerical screening only; differences between refinements are not rigorous total-error bounds or astronomical calibration accuracy.",
+  "metrics": {
+    "selectedPowerDifferencePercentagePoints": 0.0715297362594125,
+    "maximumNormalizedAnalyzerComponentDifference": 0.013697875007491978,
+    "conditionRelativeDifference": 0.013844799792346763,
+    "worstShotNoiseVarianceRelativeDifference": 0.028408584457148445,
+    "maximumStokesTransferMatrixElement": 0.015019034139271525,
+    "maximumNormalizedStokesDifferenceOver307States": 0.01809128094285528,
+    "maximumEnergyResidual": 0.0030535428674165477
+  },
+  "checks": {
+    "powerDriftWithin2PercentagePoints": true,
+    "normalizedAnalyzerComponentDriftWithinPoint02": true,
+    "conditionRelativeDriftWithin5percent": true,
+    "worstNoiseVarianceDriftWithin5percent": true,
+    "normalizedStokesTransferDifferenceWithinPoint05": true,
+    "energyResidualWithin2percent": true,
+    "frameSolverConverged": true,
+    "modalSolveBackwardError": true
+  },
+  "passed": true
+}
