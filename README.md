@@ -34,23 +34,30 @@ original layout is the better choice. Details: [`docs/V5-AUDIT-TH.md`](docs/V5-A
 
 ```
 docs/                       SPEC.md (requirements + every design decision), V5-AUDIT-TH.md (V5 audit, Thai)
-figures/                    layout figures and the scripts that draw them
-v2-library-fit/             v2: pillar library fitted to the researchers' table, first COMSOL unit cells
-v3-fem-300nm/               v3: fresh COMSOL library at p = 300 nm, 144-site design, research GDS
-v4-full-wave/               v4: full-pattern COMSOL checks of the v3 layout (2×2 patches, PML, whole cell)
-v5-coupling-optimization/   V5: whole-cell vector RCWA, layout variants, convergence checks, RESEARCH GDS
-(root)                      solvers and scripts; they read and write the version folders by relative path
+figures/                    every figure, and the scripts that draw them
+layout/                     GDS files: v2 candidate, v3 research layout, V5 baseline / bias / p280 variants
+sim/analysis/               Node.js scripts: design, library fits, layout export, RCWA analysis, audit
+sim/rcwa/                   MATLAB vector RCWA solver, V5 run wrapper and tests
+sim/comsol/                 COMSOL 6.4 Java builders (unit cells, supercells, patches, PML, verification)
+sim/tools/                  render-overview.ps1; legacy-packaging/ holds the old zip-bundle scripts
+results/v1-seed/            phase map, seed geometry, preliminary geometry spec
+results/v2-library-fit/     v2: pillar library fitted to the researchers' table, first COMSOL unit cells
+results/v3-fem-300nm/       v3: fresh COMSOL library at p = 300 nm, 144-site design
+results/v4-full-wave/       v4: full-pattern COMSOL checks of the v3 layout (2×2 patches, PML, whole cell)
+results/v5-coupling-optimization/  V5: whole-cell RCWA results, layout variants, convergence checks
 ```
 
-Scripts sit at the repository root and address the version folders by relative path, so run them from
-the root (`node audit-v5.cjs 45`). The MATLAB and COMSOL Java files still contain the original absolute
-root `C:/Users/User/Downloads/mpg-design/`: change it to your checkout before running them.
+Run the Node scripts from the repository root, e.g. `node sim/analysis/audit-v5.cjs 45`: they locate
+`results/`, `layout/`, `docs/` and `figures/` relative to their own folder. `sim/rcwa/run_rcwa_v5.m` also
+finds `results/` from its own location. The COMSOL Java builders use the placeholder root
+`C:/path/to/metasurface/results/`: set it to your checkout before running them. The scripts in
+`sim/tools/legacy-packaging/` built the old zip bundles and do not run as-is in this layout.
 
 ## Solvers and scripts
 
 | step | files |
 |---|---|
-| design target, phase map | `design-mpg.cjs`, `build-geometry-seed.cjs`, `metasurface-geometry-spec.txt`, `render-overview.ps1` → `design-overview.png` |
+| design target, phase map | `design-mpg.cjs`, `build-geometry-seed.cjs` → `results/v1-seed/`; `sim/tools/render-overview.ps1` → `figures/design-overview.png` |
 | pillar library fit (v2, v3) | `fit-library.cjs`, `fit-fresh-library.cjs`, `optimize-fresh-discrete.cjs`, `finalize-candidate.cjs`, `publish-fresh-design.cjs` |
 | COMSOL unit cells and supercells | `MpgUnitCell.java`, `MpgUnitRefine.java`, `MpgFreshLibrary.java`, `MpgSupercell.java`, `MpgSupercellV3.java`, `MpgRotationCheck.java` |
 | v4 full-wave checks | `MpgPatch*.java`, `MpgPml.java`, `MpgSweptPml.java`, `MpgFull*.java`, `prepare-v4-patch.cjs`, `compare-v4-*.cjs`, `analyze-v4-pml.cjs`, `check-v4*.cjs`, `write-v4-report.cjs` |
@@ -60,11 +67,23 @@ root `C:/Users/User/Downloads/mpg-design/`: change it to your checkout before ru
 | shared maths | `mpg-math.cjs`, `v5-optics.cjs`, `modal-stokes.cjs`, `read-mat5.cjs` |
 | figures | `figures/plot_metasurface.py`, `figures/plot_metasurface_th.py` |
 
-Reproducing a V5 run: see [`v5-coupling-optimization/REPRODUCE.md`](v5-coupling-optimization/REPRODUCE.md).
-In short, copy a `*-job.json` to `v5-coupling-optimization/rcwa-job.json`, run `run_rcwa_v5` in MATLAB
-(R2025a; M = 45 took 22–24 min per layout on 8 threads, matrix size 12,722), then
-`node analyze-v5-bases.cjs <case>`, `node check-v5-convergence.cjs <coarse> <fine> harmonic`,
-`node audit-v5.cjs <M>` and `node write-v5-audit.cjs <M>`.
+The `.cjs` files live in `sim/analysis/`, the `.m` files in `sim/rcwa/`, the `.java` files in `sim/comsol/`.
+
+Reproducing a V5 run: see [`results/v5-coupling-optimization/REPRODUCE.md`](results/v5-coupling-optimization/REPRODUCE.md).
+In short, copy a `*-job.json` to `results/v5-coupling-optimization/rcwa-job.json`, run `run_rcwa_v5` from
+`sim/rcwa/` in MATLAB (R2025a; M = 45 took 22–24 min per layout on 8 threads, matrix size 12,722), then
+from the repository root:
+
+```
+node sim/analysis/analyze-v5-bases.cjs <case>
+node sim/analysis/check-v5-convergence.cjs <coarse> <fine> harmonic
+node sim/analysis/audit-v5.cjs <M>
+node sim/analysis/write-v5-audit.cjs <M>
+```
+
+`run_rcwa_v5.m` hashes the solver sources into each result; because moving it into this layout changed
+its text, re-running an existing case label stops with a signature mismatch. Use a new case label.
+The figures: `python figures/plot_metasurface_th.py results/v5-coupling-optimization figures/V5-metasurface-layout-TH.png`.
 
 Node.js for the `.cjs` scripts, MATLAB for the RCWA, COMSOL Multiphysics 6.4 with its Java API for the
 FEM models, Python 3 with numpy and matplotlib for the figures.
@@ -79,7 +98,7 @@ FEM models, Python 3 with numpy and matplotlib for the figures.
 
 - [`docs/SPEC.md`](docs/SPEC.md): requirements and every design decision, v2 to V5, with the numbers behind them
 - [`docs/V5-AUDIT-TH.md`](docs/V5-AUDIT-TH.md): detailed V5 audit, M = 33–45 trend, caveats (Thai)
-- `v3-fem-300nm/START-HERE-TH.txt`, `v4-full-wave/START-HERE-TH-V4.txt`, `v5-coupling-optimization/START-HERE-TH-V5.md`: per-version notes (Thai)
+- `results/v3-fem-300nm/START-HERE-TH.txt`, `results/v4-full-wave/START-HERE-TH-V4.txt`, `results/v5-coupling-optimization/START-HERE-TH-V5.md`: per-version notes (Thai)
 
 ## Next
 

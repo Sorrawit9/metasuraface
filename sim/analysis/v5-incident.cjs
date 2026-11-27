@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),{read}=require('./v5-optics.cjs'),{add,mul,polar,conj,norm}=require('./mpg-math.cjs');
+function fit(z,e,q){let g=[0,0],b0=[0,0],b1=[0,0];for(let i=0;i<z.length;i++){g=add(g,polar(1,-2*q*z[i]));b0=add(b0,mul(polar(1,-q*z[i]),e[i]));b1=add(b1,mul(polar(1,q*z[i]),e[i]));}const N=z.length,det=N*N-norm(g),gb1=mul(g,b1),gb0=mul(conj(g),b0),down=b0.map((v,i)=>(N*v-gb1[i])/det),up=b1.map((v,i)=>(N*v-gb0[i])/det);let squared=0,signal=0;for(let i=0;i<N;i++){const pred=add(mul(down,polar(1,q*z[i])),mul(up,polar(1,-q*z[i])));squared+=norm(e[i].map((v,k)=>v-pred[k]));signal+=norm(e[i]);}return {down,up,rmsError:Math.sqrt(squared/N),relativeRmsError:signal?Math.sqrt(squared/signal):0};}
+module.exports={fit};
+if(require.main===module){const name=process.argv[2],count=+(process.argv[3]||4),dir=path.join(__dirname,'../../results/v5-coupling-optimization'),z=[750,800,850,900,950,1000,1050],k0=2*Math.PI/460.7,results=[];
+ for(let s=0;s<count;s++){
+  const data=read(path.join(dir,`${name}-incident-s${s}.csv`));for(const zz of z)if(Math.abs(data.get('area_'+zz)[0]-1)>1e-6)throw Error('Incident-plane area mismatch');
+  const samples=['Ex','Ey'].map(c=>z.map(zz=>data.get(c+'_'+zz))),evaluate=q=>{const f=samples.map(e=>fit(z,e,q));return {q,f,error:f.reduce((sum,v)=>sum+v.rmsError*v.rmsError,0)};};let best=evaluate(k0);
+  for(let i=-400;i<=400;i++){const trial=evaluate(k0*(1+i/4000));if(trial.error<best.error)best=trial;}const center=best.q;for(let i=-20;i<=20;i++){const trial=evaluate(center+k0*i/80000);if(trial.error<best.error)best=trial;}
+  const physical=evaluate(k0),down=best.f.map(v=>v.down),up=best.f.map(v=>v.up);results.push({solution:s,physicalWavenumberFit:physical.f,freeWavenumberFit:{kRelativeToPhysical:best.q/k0,components:best.f},incidentPowerEstimate:down.reduce((sum,v)=>sum+norm(v),0),normalReflectionPowerEstimate:up.reduce((sum,v)=>sum+norm(v),0),incidentJones:down,reflectedJones:up});
+ }
+ const result={name,heightsNm:z,method:'Complex two-direction least squares of zero-order E averaged on seven homogeneous-air planes. A free fitted k diagnoses FEM dispersion; it is not used to alter the physical wavelength.',limitations:'This is a diagnostic/calibration estimate with finite-element interpolation and dispersion uncertainty. It does not by itself establish power conservation or remove PML error.',solutions:results};fs.writeFileSync(path.join(dir,name+'-incident-analysis.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));
+}

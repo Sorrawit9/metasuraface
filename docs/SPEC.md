@@ -17,11 +17,11 @@ assumed (TiO₂ n = 2.483, SiO₂ n = 1.4642, k = 0), not measured on a deposite
 
 | version | what changed | main result | folder |
 |---|---|---|---|
-| seed | phase map, rectangular seed pillars 200 × 100 nm, pitch 357.5 nm, period 4.29 µm | geometry only, not phase-matched | root (`metasurface-geometry-spec.txt`) |
-| v2 | library fitted to the researchers' table (460.2 nm, p 360 nm, 600 nm tall) | first COMSOL unit cells; table conditions differ from ours | `v2-library-fit/` |
-| v3 | fresh COMSOL library at 460.7 nm, **pitch 300 nm**, 12 × 12 = 144 sites, 3.6 µm period | local-periodic surrogate: ~77 % into the four orders; research GDS | `v3-fem-300nm/` |
-| v4 | full-pattern COMSOL checks of v3 | local surrogate fails: whole cell 47 % (Y input, rough mesh) vs 77 % predicted | `v4-full-wave/` |
-| V5 | whole-cell vector RCWA; layout variants, incl. +5/+10 nm pillar bias | bias variant loses 3.2 pp of light for no noise gain; original kept | `v5-coupling-optimization/` |
+| seed | phase map, rectangular seed pillars 200 × 100 nm, pitch 357.5 nm, period 4.29 µm | geometry only, not phase-matched | `results/v1-seed/` |
+| v2 | library fitted to the researchers' table (460.2 nm, p 360 nm, 600 nm tall) | first COMSOL unit cells; table conditions differ from ours | `results/v2-library-fit/` |
+| v3 | fresh COMSOL library at 460.7 nm, **pitch 300 nm**, 12 × 12 = 144 sites, 3.6 µm period | local-periodic surrogate: ~77 % into the four orders; research GDS | `results/v3-fem-300nm/` |
+| v4 | full-pattern COMSOL checks of v3 | local surrogate fails: whole cell 47 % (Y input, rough mesh) vs 77 % predicted | `results/v4-full-wave/` |
+| V5 | whole-cell vector RCWA; layout variants, incl. +5/+10 nm pillar bias | bias variant loses 3.2 pp of light for no noise gain; original kept | `results/v5-coupling-optimization/` |
 
 ## Decisions
 
