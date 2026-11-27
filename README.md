@@ -8,6 +8,12 @@ intensities together give the full Stokes vector I, Q, U, V (the idea behind
 **Status:** design and simulation only. Nothing here has been fabricated or measured, and no layout is
 approved for fabrication (the GDS files are labelled `RESEARCH`).
 
+![How the polarization grating works](figures/mpg_how_it_works.png)
+
+The four spots behind the grating each carry a different analyzer state; the 4 × 4 instrument matrix
+turns the four measured powers back into I, Q, U, V. The closer the analyzer states are to a regular
+tetrahedron on the Poincaré sphere, the less measurement noise is amplified.
+
 ![Original and V5 unit cells](figures/V5-metasurface-layout.png)
 
 ## Headline numbers (simulation, V5 RCWA at M = 45)
@@ -29,6 +35,14 @@ approved for fabrication (the GDS files are labelled `RESEARCH`).
 **Conclusion so far:** V5 (every pillar +5 nm in x, +10 nm in y) loses 3.2 percentage points of
 useful light and gains only a ~4 % lower condition number; shot noise is a tie. In this model the
 original layout is the better choice. Details: [`docs/V5-AUDIT-TH.md`](docs/V5-AUDIT-TH.md) (Thai).
+
+![Where the light goes](figures/mpg_light_budget.png)
+
+![Convergence with harmonic order](figures/mpg_convergence.png)
+
+The light loss of V5 is the same at every resolution; its condition-number and shot-noise advantages
+shrink as the harmonic order M grows, and at M = 45 the shot-noise ratio straddles 1.
+Figures are drawn by `python figures/mpg_figures.py 45` from `results/v5-coupling-optimization/v5-detailed-audit-m45.json`.
 
 ## Folders
 
@@ -65,7 +79,7 @@ finds `results/` from its own location. The COMSOL Java builders use the placeho
 | V5 layout variants | `propose-v5-bias-grid.cjs`, `propose-v5-angle-trials.cjs`, `propose-v5-pitch.cjs`, `optimize-v5.cjs`, `v5-surrogate.cjs`, `export-v5-layout.cjs` |
 | V5 analysis and audit | `analyze-v5-bases.cjs`, `analyze-v5-rcwa.cjs`, `rank-v5-rcwa.cjs`, `check-v5-*.cjs`, `report-v5-comparison.cjs`, `audit-v5.cjs`, `write-v5-audit.cjs` |
 | shared maths | `mpg-math.cjs`, `v5-optics.cjs`, `modal-stokes.cjs`, `read-mat5.cjs` |
-| figures | `figures/plot_metasurface.py`, `figures/plot_metasurface_th.py` |
+| figures | `figures/mpg_figures.py` (how it works, light budget, convergence), `figures/plot_metasurface.py`, `figures/plot_metasurface_th.py` (layout) |
 
 The `.cjs` files live in `sim/analysis/`, the `.m` files in `sim/rcwa/`, the `.java` files in `sim/comsol/`.
 
